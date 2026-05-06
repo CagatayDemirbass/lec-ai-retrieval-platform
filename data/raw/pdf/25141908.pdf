@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1441 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25141908) Tj
+0 -12 Td (Title: Expression of a human cytomegalovirus latency-associated homolog of interleukin-10 during the productive phase of infection.) Tj
+0 -12 Td () Tj
+0 -12 Td (The human cytomegalovirus UL111A region is active during both productive and latent phases) Tj
+0 -12 Td (of infection. During productive infection, the virus expresses ORF79, a protein with) Tj
+0 -12 Td (oncogenic properties, and cmvIL-10, a functional homolog of human IL-10. During latent) Tj
+0 -12 Td (infection of myeloid progenitor cells, an alternately spliced variant of cmvIL-10, termed) Tj
+0 -12 Td (latency-associated \(LA\) cmvIL-10 has previously been identified. To determine whether) Tj
+0 -12 Td (LAcmvIL-10 transcription occurs during productive infection, we performed 5' and 3' RACE to) Tj
+0 -12 Td (map UL111A-region transcripts in productively infected human foreskin fibroblasts \(HFFs\).) Tj
+0 -12 Td (This analysis revealed the presence of a singly spliced UL111A-region transcript predicted) Tj
+0 -12 Td (to encode LAcmvIL-10. This transcript was expressed in HFFs with early \(beta\) kinetics, a) Tj
+0 -12 Td (temporal class that differs from that of ORF79 \(alpha kinetics\) and cmvIL-10 \(gamma) Tj
+0 -12 Td (kinetics\). These data identify and map a transcript encoding a latency-associated homolog of) Tj
+0 -12 Td (IL-10 which is expressed by the virus during the productive phase of infection.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1804
+%%EOF

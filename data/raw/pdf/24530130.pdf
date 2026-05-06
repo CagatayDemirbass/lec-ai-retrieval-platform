@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1501 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24530130) Tj
+0 -12 Td (Title: Genome-wide association study identifies variants at CLU and CR1 associated with Alzheimer's disease) Tj
+0 -12 Td () Tj
+0 -12 Td (The gene encoding apolipoprotein E \(APOE\) on chromosome 19 is the only confirmed) Tj
+0 -12 Td (susceptibility locus for late-onset Alzheimer's disease. To identify other risk loci, we) Tj
+0 -12 Td (conducted a large genome-wide association study of 2,032 individuals from France with) Tj
+0 -12 Td (Alzheimer's disease \(cases\) and 5,328 controls. Markers outside APOE with suggestive) Tj
+0 -12 Td (evidence of association \(P < 10?5\) were examined in collections from Belgium, Finland, Italy) Tj
+0 -12 Td (and Spain totaling 3,978 Alzheimer's disease cases and 3,297 controls. Two loci gave) Tj
+0 -12 Td (replicated evidence of association: one within CLU \(also called APOJ\), encoding clusterin or) Tj
+0 -12 Td (apolipoprotein J, on chromosome 8 \(rs11136000, OR = 0.86, 95% CI 0.81?0.90, P = 7.5 × 10?9) Tj
+0 -12 Td (for combined data\) and the other within CR1, encoding the complement component \(3b/4b\)) Tj
+0 -12 Td (receptor 1, on chromosome 1 \(rs6656401, OR = 1.21, 95% CI 1.14?1.29, P = 3.7 × 10?9 for) Tj
+0 -12 Td (combined data\). Previous biological studies support roles of CLU and CR1 in the clearance of) Tj
+0 -12 Td (? amyloid \(A?\) peptide, the principal constituent of amyloid plaques, which are one of the) Tj
+0 -12 Td (major brain lesions of individuals with Alzheimer's disease.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1864
+%%EOF

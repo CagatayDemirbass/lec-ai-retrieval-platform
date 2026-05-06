@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1979 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23959496) Tj
+0 -12 Td (Title: PRC2 complexes with JARID2, MTF2, and esPRC2p48 in ES cells to modulate ES cell pluripotency and somatic cell reprogramming.) Tj
+0 -12 Td () Tj
+0 -12 Td (Polycomb repressive complex two \(PRC2\) has been implicated in embryonic stem \(ES\) cell) Tj
+0 -12 Td (pluripotency; however, the mechanistic roles of this complex are unclear. It was assumed) Tj
+0 -12 Td (that ES cells contain PRC2 with the same subunit composition as that identified in HeLa) Tj
+0 -12 Td (cells and Drosophila embryos. Here, we report that PRC2 in mouse ES cells contains at least) Tj
+0 -12 Td (three additional subunits: JARID2, MTF2, and a novel protein denoted esPRC2p48. JARID2,) Tj
+0 -12 Td (MTF2, and esPRC2p48 are highly expressed in mouse ES cells compared to differentiated cells.) Tj
+0 -12 Td (Importantly, knockdowns of JARID2, MTF2, or esPRC2p48 alter the level of PRC2-mediated H3K27) Tj
+0 -12 Td (methylation and result in the expression of differentiation-associated genes in ES cells.) Tj
+0 -12 Td (Interestingly, expression of JARID2, MTF2, and esPRC2p48 together, but not individually,) Tj
+0 -12 Td (enhances Oct4/Sox2/Klf4-mediated reprogramming of mouse embryonic fibroblasts \(MEFs\) into) Tj
+0 -12 Td (induced pluripotent stem cells, whereas knockdown or knockout of JARID2, MTF2, or esPRC2p48) Tj
+0 -12 Td (significantly inhibits reprogramming. JARID2, MTF2, and esPRC2p48 modulate H3K27 methylation) Tj
+0 -12 Td (and facilitate repression of lineage-associated gene expression when transduced into MEFs,) Tj
+0 -12 Td (and synergistically stimulate the histone methyltransferase activity of PRC2 in vitro.) Tj
+0 -12 Td (Therefore, these studies identify JARID2, MTF2, and esPRC2p48 as important regulatory) Tj
+0 -12 Td (subunits of PRC2 in ES cells and reveal critical functions of these subunits in modulating) Tj
+0 -12 Td (PRC2's activity and gene expression both in ES cells and during somatic cell reprogramming.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2342
+%%EOF

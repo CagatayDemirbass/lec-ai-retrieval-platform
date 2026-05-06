@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1424 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25300426) Tj
+0 -12 Td (Title: LIF/STAT3 controls ES cell self-renewal and pluripotency by a Myc-dependent mechanism.) Tj
+0 -12 Td () Tj
+0 -12 Td (Murine ES cells can be maintained as a pluripotent, self-renewing population by) Tj
+0 -12 Td (LIF/STAT3-dependent signaling. The downstream effectors of this pathway have not been) Tj
+0 -12 Td (previously defined. In this report, we identify a key target of the LIF self-renewal pathway) Tj
+0 -12 Td (by showing that STAT3 directly regulates the expression of the Myc transcription factor.) Tj
+0 -12 Td (Murine ES cells express elevated levels of Myc and following LIF withdrawal, Myc mRNA levels) Tj
+0 -12 Td (collapse and Myc protein becomes phosphorylated on threonine 58 \(T58\), triggering its) Tj
+0 -12 Td (GSK3beta dependent degradation. Maintained expression of stable Myc \(T58A\) renders self-) Tj
+0 -12 Td (renewal and maintenance of pluripotency independent of LIF. By contrast, expression of a) Tj
+0 -12 Td (dominant negative form of Myc antagonizes self-renewal and promotes differentiation.) Tj
+0 -12 Td (Transcriptional control by STAT3 and suppression of T58 phosphorylation are crucial for) Tj
+0 -12 Td (regulation of Myc activity in ES cells and therefore in promoting self-renewal. Together,) Tj
+0 -12 Td (our results establish a mechanism for how LIF and STAT3 regulate ES cell self-renewal and) Tj
+0 -12 Td (pluripotency.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1787
+%%EOF

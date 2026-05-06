@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1711 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25175223) Tj
+0 -12 Td (Title: Specific HDV RNA-templated transcription by pol II in vitro.) Tj
+0 -12 Td () Tj
+0 -12 Td (RNA polymerase II is implicated in the RNA-templated RNA synthesis during replication of) Tj
+0 -12 Td (viroids and Hepatitis Delta Virus \(HDV\); however, neither the RNA template nor protein) Tj
+0 -12 Td (factor requirements for this process are well defined. We have developed an in vitro) Tj
+0 -12 Td (transcription system based on HeLa cell nuclear extract \(NE\), in which a segment of) Tj
+0 -12 Td (antigenomic RNA corresponding to the left-hand tip region of the HDV rod-like structure) Tj
+0 -12 Td (serves as a template for efficient and highly specific RNA synthesis. Accumulation of the) Tj
+0 -12 Td (unique RNA product is highly sensitive to alpha-amanitin in HeLa NE and only partially) Tj
+0 -12 Td (sensitive to this drug in NE from PMG cells that contain an allele of the alpha-amanitin-) Tj
+0 -12 Td (resistant subunit of pol II, strongly suggesting pol II involvement in this reaction.) Tj
+0 -12 Td (Detailed analysis of the RNA product revealed that it represents a chimeric molecule) Tj
+0 -12 Td (composed of a newly synthesized transcript covalently attached to the 5' half of the RNA) Tj
+0 -12 Td (template. Selection of the start site for transcription is remarkably specific and depends) Tj
+0 -12 Td (on the secondary structure of the RNA template, rather than on its primary sequence. Some) Tj
+0 -12 Td (features of this reaction resemble the RNA cleavage-extension process observed for pol II-) Tj
+0 -12 Td (arrested complexes in vitro. A possible involvement of the described reaction in HDV) Tj
+0 -12 Td (replication is discussed.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2074
+%%EOF

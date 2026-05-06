@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1657 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24234341) Tj
+0 -12 Td (Title: lumi: a pipeline for processing Illumina microarray.) Tj
+0 -12 Td () Tj
+0 -12 Td (UNLABELLED Illumina microarray is becoming a popular microarray platform. The BeadArray) Tj
+0 -12 Td (technology from Illumina makes its preprocessing and quality control different from other) Tj
+0 -12 Td (microarray technologies. Unfortunately, most other analyses have not taken advantage of the) Tj
+0 -12 Td (unique properties of the BeadArray system, and have just incorporated preprocessing methods) Tj
+0 -12 Td (originally designed for Affymetrix microarrays. lumi is a Bioconductor package especially) Tj
+0 -12 Td (designed to process the Illumina microarray data. It includes data input, quality control,) Tj
+0 -12 Td (variance stabilization, normalization and gene annotation portions. In specific, the lumi) Tj
+0 -12 Td (package includes a variance-stabilizing transformation \(VST\) algorithm that takes advantage) Tj
+0 -12 Td (of the technical replicates available on every Illumina microarray. Different normalization) Tj
+0 -12 Td (method options and multiple quality control plots are provided in the package. To better) Tj
+0 -12 Td (annotate the Illumina data, a vendor independent nucleotide universal identifier \(nuID\) was) Tj
+0 -12 Td (devised to identify the probes of Illumina microarray. The nuID annotation packages and) Tj
+0 -12 Td (output of lumi processed results can be easily integrated with other Bioconductor packages) Tj
+0 -12 Td (to construct a statistical data analysis pipeline for Illumina data. AVAILABILITY The lumi) Tj
+0 -12 Td (Bioconductor package, www.bioconductor.org) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2020
+%%EOF

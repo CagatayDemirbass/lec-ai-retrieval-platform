@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2009 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24712186) Tj
+0 -12 Td (Title: Orai1 and STIM reconstitute store-operated calcium channel function.) Tj
+0 -12 Td () Tj
+0 -12 Td (The two membrane proteins, STIM1 and Orai1, have each been shown to be essential for the) Tj
+0 -12 Td (activation of store-operated channels \(SOC\). Yet, how these proteins functionally interact) Tj
+0 -12 Td (is not known. Here, we reveal that STIM1 and Orai1 expressed together reconstitute) Tj
+0 -12 Td (functional SOCs. Expressed alone, Orai1 strongly reduces store-operated Ca\(2+\) entry \(SOCE\)) Tj
+0 -12 Td (in human embryonic kidney 293 cells and the Ca\(2+\) release-activated Ca\(2+\) current) Tj
+0 -12 Td (\(I\(CRAC\)\) in rat basophilic leukemia cells. However, expressed along with the store-sensing) Tj
+0 -12 Td (STIM1 protein, Orai1 causes a massive increase in SOCE, enhancing the rate of Ca\(2+\)entry by) Tj
+0 -12 Td (up to 103-fold. This entry is entirely store-dependent since the same coexpression causes no) Tj
+0 -12 Td (measurable store-independent Ca\(2+\) entry. The entry is completely blocked by the SOC) Tj
+0 -12 Td (blocker, 2-aminoethoxydiphenylborate. Orai1 and STIM1 coexpression also caused a large gain) Tj
+0 -12 Td (in CRAC channel function in rat basophilic leukemia cells. The close STIM1 homologue, STIM2,) Tj
+0 -12 Td (inhibited SOCE when expressed alone but coexpressed with Orai1 caused substantial) Tj
+0 -12 Td (constitutive \(store-independent\) Ca\(2+\) entry. STIM proteins are known to mediate Ca\(2+\)) Tj
+0 -12 Td (store-sensing and endoplasmic reticulum-plasma membrane coupling with no intrinsic channel) Tj
+0 -12 Td (properties. Our results revealing a powerful gain in SOC function dependent on the presence) Tj
+0 -12 Td (of both Orai1 and STIM1 strongly suggest that Orai1 contributes the PM channel component) Tj
+0 -12 Td (responsible for Ca\(2+\) entry. The suppression of SOC function by Orai1 overexpression likely) Tj
+0 -12 Td (reflects a required stoichiometry between STIM1 and Orai1.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2372
+%%EOF

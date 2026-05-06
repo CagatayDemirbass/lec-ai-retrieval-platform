@@ -1,0 +1,14 @@
+{
+  "dataset": "BEIR SciFact",
+  "source_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "downloaded_archive": "data/external/beir/scifact.zip",
+  "archive_size_bytes": 2816079,
+  "sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "unpacked_files": {
+    "corpus_jsonl_rows": 5183,
+    "queries_jsonl_rows": 1109,
+    "qrels_train_rows_including_header": 920,
+    "qrels_test_rows_including_header": 340
+  },
+  "retrieval_use": "corpus + queries + qrels for recall, MRR, nDCG, and latency evaluation"
+}

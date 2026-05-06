@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 3486 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24323695) Tj
+0 -12 Td (Title: Pulmonologist involvement, stage-specific treatment, and survival in adults with non-small cell lung cancer and chronic obstructive pulmonary disease.) Tj
+0 -12 Td () Tj
+0 -12 Td (RATIONALE Up to 80% of patients with lung cancer have comorbid chronic obstructive pulmonary) Tj
+0 -12 Td (disease \(COPD\). Many of them are poor candidates for stage-specific lung cancer treatment) Tj
+0 -12 Td (due to diminished lung function and poor functional status, and many forego treatment. The) Tj
+0 -12 Td (negative effect of COPD may be moderated by pulmonologist-guided management. OBJECTIVES This) Tj
+0 -12 Td (study examined the association between pulmonologist management and the probability of) Tj
+0 -12 Td (receiving the recommended stage-specific treatment modality and overall survival among) Tj
+0 -12 Td (patients with non-small cell lung cancer \(NSCLC\) with preexisting COPD. METHODS Early- and) Tj
+0 -12 Td (advanced-stage NSCLC cases diagnosed between 2002 and 2005 with a prior COPD diagnosis \(3-24) Tj
+0 -12 Td (months before NSCLC diagnosis\) were identified in Surveillance, Epidemiology, and End) Tj
+0 -12 Td (Results tumor registry data linked to Medicare claims. Study outcomes included receipt of) Tj
+0 -12 Td (recommended stage-specific treatment \(surgical resection for early-stage NSCLC and) Tj
+0 -12 Td (chemotherapy for advanced-stage NSCLC [advNSCLC]\) and overall survival. Pulmonologist) Tj
+0 -12 Td (management was considered present if one or more Evaluation and Management visit claims with) Tj
+0 -12 Td (pulmonologist specialty were observed within 6 months after NSCLC diagnosis. Stage-specific) Tj
+0 -12 Td (multivariate logistic regression tested association between pulmonologist management and) Tj
+0 -12 Td (treatment received. Cox proportional hazard models examined the independent association) Tj
+0 -12 Td (between pulmonologist care and mortality. Two-stage residual inclusion instrumental variable) Tj
+0 -12 Td (\(2SRI-IV\) analyses tested and adjusted for potential confounding based on unobserved factors) Tj
+0 -12 Td (or measurement error. MEASUREMENTS AND MAIN RESULTS The cohorts included 5,488 patients with) Tj
+0 -12 Td (early-stage NSCLC and 6,426 patients with advNSCLC disease with preexisting COPD.) Tj
+0 -12 Td (Pulmonologist management was recorded for 54.9% of patients with early stage NSCLC and 35.7%) Tj
+0 -12 Td (of patients with advNSCLC. Of those patients with pulmonologist involvement, 58.5% of) Tj
+0 -12 Td (patients with early NSCLC received surgical resection, and 43.6% of patients with advNSCLC) Tj
+0 -12 Td (received chemotherapy. Pulmonologist management post NSCLC diagnosis was associated with) Tj
+0 -12 Td (increased surgical resection rates \(odds ratio, 1.26; 95% confidence interval, 1.11-1.45\)) Tj
+0 -12 Td (for early NSCLC and increased chemotherapy rates \(odds ratio, 1.88; 95% confidence interval,) Tj
+0 -12 Td (1.67-2.10\) for advNSCLC. Pulmonologist management was also associated with reduced mortality) Tj
+0 -12 Td (risk for patients with early-stage NSCLC but not AdvNSCLC. CONCLUSIONS Pulmonologist) Tj
+0 -12 Td (management had a positive association with rates of stage-specific treatment in both groups) Tj
+0 -12 Td (and overall survival in early-stage NSCLC. These results provide preliminary support for the) Tj
+0 -12 Td (recently published guidelines emphasizing the role of pulmonologists in lung cancer) Tj
+0 -12 Td (management.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3849
+%%EOF

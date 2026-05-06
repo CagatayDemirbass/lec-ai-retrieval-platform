@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1437 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23887844) Tj
+0 -12 Td (Title: Glucose Metabolism Inhibits Apoptosis in Neurons and Cancer Cells by Redox Inactivation of Cytochrome c) Tj
+0 -12 Td () Tj
+0 -12 Td (Neurons and cancer cells use glucose extensively, yet the precise advantage of this) Tj
+0 -12 Td (adaptation remains unclear. These two seemingly disparate cell types also show an increased) Tj
+0 -12 Td (regulation of the apoptotic pathway, which allows for their long-term survival. Here we show) Tj
+0 -12 Td (that both neurons and cancer cells strictly inhibit cytochrome c-mediated apoptosis by a) Tj
+0 -12 Td (mechanism dependent on glucose metabolism. We report that the pro-apoptotic activity of) Tj
+0 -12 Td (cytochrome c is influenced by its redox state and that increases in reactive oxygen species) Tj
+0 -12 Td (\(ROS\) following an apoptotic insult lead to the oxidation and activation of cytochrome c. In) Tj
+0 -12 Td (healthy neurons and cancer cells, however, cytochrome c is reduced and held inactive by) Tj
+0 -12 Td (intracellular glutathione \(GSH\), generated as a result of glucose metabolism by the pentose) Tj
+0 -12 Td (phosphate pathway. These results uncover a striking similarity in apoptosis regulation) Tj
+0 -12 Td (between neurons and cancer cells and provide insight into an adaptive advantage offered by) Tj
+0 -12 Td (the Warburg effect for cancer cell evasion of apoptosis and for long-term neuronal survival.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1800
+%%EOF

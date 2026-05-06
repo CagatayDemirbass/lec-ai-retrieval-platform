@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1915 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23913146) Tj
+0 -12 Td (Title: Molecular mechanisms that funnel RNA precursors into endogenous small-interfering RNA and microRNA biogenesis pathways in Drosophila.) Tj
+0 -12 Td () Tj
+0 -12 Td (In Drosophila, three types of endogenous small RNAs-microRNAs \(miRNAs\), PIWI-interacting) Tj
+0 -12 Td (RNAs \(piRNAs\), and endogenous small-interfering RNAs \(endo-siRNAs or esiRNAs\)-function as) Tj
+0 -12 Td (triggers in RNA silencing. Although piRNAs are produced independently of Dicer, miRNA and) Tj
+0 -12 Td (esiRNA biogenesis pathways require Dicer1 and Dicer2, respectively. Recent studies have) Tj
+0 -12 Td (shown that among the four isoforms of Loquacious \(Loqs\), Loqs-PB and Loqs-PD are involved in) Tj
+0 -12 Td (miRNA and esiRNA processing pathways, respectively. However, how these Loqs isoforms) Tj
+0 -12 Td (function in their respective small RNA biogenesis pathways remains elusive. Here, we show) Tj
+0 -12 Td (that Loqs-PD associates specifically with Dicer2 through its C-terminal domain. The) Tj
+0 -12 Td (Dicer2-Loqs-PD complex contains R2D2, another known Dicer2 partner, and excises both) Tj
+0 -12 Td (exogenous siRNAs and esiRNAs from their corresponding precursors in vitro. However, Loqs-PD,) Tj
+0 -12 Td (but not R2D2, enhanced Dicer2 activity. The Dicer2-Loqs-PD complex processes esiRNA) Tj
+0 -12 Td (precursor hairpins with long stems, which results in the production of AGO2-associated small) Tj
+0 -12 Td (RNAs. Interestingly, however, small RNAs derived from terminal hairpins of esiRNA precursors) Tj
+0 -12 Td (are loaded onto AGO1; thus, they are classified as a new subset of miRNAs. These results) Tj
+0 -12 Td (suggest that the precursor RNA structure determines the biogenesis mechanism of esiRNAs and) Tj
+0 -12 Td (miRNAs, thereby implicating hairpin structures with long stems as intermediates in the) Tj
+0 -12 Td (evolution of Drosophila miRNA.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2278
+%%EOF

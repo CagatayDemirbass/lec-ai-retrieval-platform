@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2062 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25499612) Tj
+0 -12 Td (Title: Infectiousness of malaria-endemic human populations to vectors.) Tj
+0 -12 Td () Tj
+0 -12 Td (Despite its key role in determining the stability and intensity of malaria transmission, the) Tj
+0 -12 Td (infectiousness of human populations to mosquitoes has rarely been estimated. Field-based) Tj
+0 -12 Td (analyses of malaria transmission have frequently relied on the prevalence of asexual) Tj
+0 -12 Td (parasites or gametocytes as proxies for infectiousness. We now summarize empirical data on) Tj
+0 -12 Td (human infectiousness from Africa and Papua New Guinea. Over a wide range of transmission) Tj
+0 -12 Td (intensities there is little relationship between the infectiousness of human populations to) Tj
+0 -12 Td (vector mosquitoes and mosquito-to-human transmission intensity. We compare these data with) Tj
+0 -12 Td (the predictions of a stochastic simulation model of Plasmodium falciparum epidemiology. This) Tj
+0 -12 Td (model predicted little variation in the infectiousness of the human population for) Tj
+0 -12 Td (entomologic inoculation rates \(EIRs\) greater than approximately 10 infectious bites per) Tj
+0 -12 Td (year, demonstrating that the lack of relationship between the EIR and the infectious) Tj
+0 -12 Td (reservoir can be explained without invoking any effects of acquired transmission-blocking) Tj
+0 -12 Td (immunity. The near absence of field data from areas with an EIR < 10 per year precluded) Tj
+0 -12 Td (validation of the model predictions for low EIR values. These results suggest that) Tj
+0 -12 Td (interventions reducing mosquito-to-human transmission will have little or no effect on human) Tj
+0 -12 Td (infectiousness at the levels of transmission found in most rural areas of sub-Saharan) Tj
+0 -12 Td (Africa. Unless very large reductions in transmission can be achieved, measures to prevent) Tj
+0 -12 Td (mosquito-to-human transmission need to be complemented with interventions that reduce the) Tj
+0 -12 Td (density or infectiousness of blood stage parasites.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2425
+%%EOF

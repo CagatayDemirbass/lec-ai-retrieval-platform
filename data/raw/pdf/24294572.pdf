@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1380 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24294572) Tj
+0 -12 Td (Title: PTEN Regulates PI\(3,4\)P2 Signaling Downstream of Class I PI3K) Tj
+0 -12 Td () Tj
+0 -12 Td (The PI3K signaling pathway regulates cell growth and movement and is heavily mutated in) Tj
+0 -12 Td (cancer. Class I PI3Ks synthesize the lipid messenger PI\(3,4,5\)P3. PI\(3,4,5\)P3 can be) Tj
+0 -12 Td (dephosphorylated by 3- or 5-phosphatases, the latter producing PI\(3,4\)P2. The PTEN tumor) Tj
+0 -12 Td (suppressor is thought to function primarily as a PI\(3,4,5\)P3 3-phosphatase, limiting) Tj
+0 -12 Td (activation of this pathway. Here we show that PTEN also functions as a PI\(3,4\)P2) Tj
+0 -12 Td (3-phosphatase, both in vitro and in vivo. PTEN is a major PI\(3,4\)P2 phosphatase in Mcf10a) Tj
+0 -12 Td (cytosol, and loss of PTEN and INPP4B, a known PI\(3,4\)P2 4-phosphatase, leads to synergistic) Tj
+0 -12 Td (accumulation of PI\(3,4\)P2, which correlated with increased invadopodia in epidermal growth) Tj
+0 -12 Td (factor \(EGF\)-stimulated cells. PTEN deletion increased PI\(3,4\)P2 levels in a mouse model of) Tj
+0 -12 Td (prostate cancer, and it inversely correlated with PI\(3,4\)P2 levels across several EGF-) Tj
+0 -12 Td (stimulated prostate and breast cancer lines. These results point to a role for PI\(3,4\)P2 in) Tj
+0 -12 Td (the phenotype caused by loss-of-function mutations or deletions in PTEN.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1743
+%%EOF

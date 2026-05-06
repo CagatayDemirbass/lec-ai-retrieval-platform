@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2119 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25513319) Tj
+0 -12 Td (Title: Coactivator SRC-2-dependent metabolic reprogramming mediates prostate cancer survival and metastasis.) Tj
+0 -12 Td () Tj
+0 -12 Td (Metabolic pathway reprogramming is a hallmark of cancer cell growth and survival and) Tj
+0 -12 Td (supports the anabolic and energetic demands of these rapidly dividing cells. The underlying) Tj
+0 -12 Td (regulators of the tumor metabolic program are not completely understood; however, these) Tj
+0 -12 Td (factors have potential as cancer therapy targets. Here, we determined that upregulation of) Tj
+0 -12 Td (the oncogenic transcriptional coregulator steroid receptor coactivator 2 \(SRC-2\), also known) Tj
+0 -12 Td (as NCOA2, drives glutamine-dependent de novo lipogenesis, which supports tumor cell survival) Tj
+0 -12 Td (and eventual metastasis. SRC-2 was highly elevated in a variety of tumors, especially in) Tj
+0 -12 Td (prostate cancer, in which SRC-2 was amplified and overexpressed in 37% of the metastatic) Tj
+0 -12 Td (tumors evaluated. In prostate cancer cells, SRC-2 stimulated reductive carboxylation of) Tj
+0 -12 Td (?-ketoglutarate to generate citrate via retrograde TCA cycling, promoting lipogenesis and) Tj
+0 -12 Td (reprogramming of glutamine metabolism. Glutamine-mediated nutrient signaling activated SRC-2) Tj
+0 -12 Td (via mTORC1-dependent phosphorylation, which then triggered downstream transcriptional) Tj
+0 -12 Td (responses by coactivating SREBP-1, which subsequently enhanced lipogenic enzyme expression.) Tj
+0 -12 Td (Metabolic profiling of human prostate tumors identified a massive increase in the) Tj
+0 -12 Td (SRC-2-driven metabolic signature in metastatic tumors compared with that seen in localized) Tj
+0 -12 Td (tumors, further implicating SRC-2 as a prominent metabolic coordinator of cancer metastasis.) Tj
+0 -12 Td (Moreover, SRC-2 inhibition in murine models severely attenuated the survival, growth, and) Tj
+0 -12 Td (metastasis of prostate cancer. Together, these results suggest that the SRC-2 pathway has) Tj
+0 -12 Td (potential as a therapeutic target for prostate cancer.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2482
+%%EOF

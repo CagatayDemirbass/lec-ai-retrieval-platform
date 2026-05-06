@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2019 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24706198) Tj
+0 -12 Td (Title: A minimal Tat system from a gram-positive organism: a bifunctional TatA subunit participates in discrete TatAC and TatA complexes.) Tj
+0 -12 Td () Tj
+0 -12 Td (The Tat system transports folded proteins across bacterial and thylakoid membranes. In Gram-) Tj
+0 -12 Td (negative organisms, a TatABC substrate-binding complex and separate TatA complex are) Tj
+0 -12 Td (believed to coalesce to form an active translocon, with all three subunits essential for) Tj
+0 -12 Td (translocation. Most Gram-positive organisms lack a tatB gene, indicating major differences) Tj
+0 -12 Td (in organization and possible differences in mode of action. Here, we have studied Tat) Tj
+0 -12 Td (complexes encoded by the tatAdCd genes of Bacillus subtilis. Expression of tatAdCd in an) Tj
+0 -12 Td (Escherichia coli tat null mutant results in efficient export of a large, cofactor-containing) Tj
+0 -12 Td (E. coli Tat substrate, TorA. We show that the tatAd gene complements E. coli mutants lacking) Tj
+0 -12 Td (either tatAE or tatB, indicating a bifunctional role for this subunit in B. subtilis.) Tj
+0 -12 Td (Second, we have identified and characterized two distinct Tat complexes that are novel in) Tj
+0 -12 Td (key respects: a TatAdCd complex of approximately 230 kDa that is significantly smaller than) Tj
+0 -12 Td (the analogous E. coli TatABC complex \(approximately 370 kDa on BN gels\) and a separate TatAd) Tj
+0 -12 Td (complex. The latter is a discrete entity of approximately 270 kDa as judged by gel) Tj
+0 -12 Td (filtration chromatography, very different from the highly heterogeneous E. coli TatA complex) Tj
+0 -12 Td (that ranges in size from approximately 50 kDa to over 600 kDa. TatA heterogeneity has been) Tj
+0 -12 Td (linked to the varying size of Tat substrates being translocated, but the singular nature of) Tj
+0 -12 Td (the B. subtilis TatAd complex suggests that discrete TatAC and TatA complexes may form a) Tj
+0 -12 Td (single form of translocon.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2382
+%%EOF

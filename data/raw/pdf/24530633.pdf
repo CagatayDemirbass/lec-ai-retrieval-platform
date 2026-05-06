@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2332 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24530633) Tj
+0 -12 Td (Title: Identification and characterization of subpopulations in undifferentiated ES cell culture.) Tj
+0 -12 Td () Tj
+0 -12 Td (Embryonic stem \(ES\) cells are pluripotent cells derived from the inner cell mass \(ICM\) and) Tj
+0 -12 Td (the epiblast, and have been suggested to be a homogeneous population with characteristics) Tj
+0 -12 Td (intermediate between them. These cells express Oct3/4 and Rex1 genes, which have been used) Tj
+0 -12 Td (as markers to indicate the undifferentiated state of ES cells. Whereas Oct3/4 is expressed) Tj
+0 -12 Td (in totipotent and pluripotent cells in the mouse life cycle, Rex1 expression is restricted) Tj
+0 -12 Td (to the ICM, and is downregulated in pluripotent cell populations in the later stages, i.e.) Tj
+0 -12 Td (the epiblast and primitive ectoderm \(PrE\). To address whether ES cells comprise a) Tj
+0 -12 Td (homogeneous population equivalent to a certain developmental stage of pluripotent cells or a) Tj
+0 -12 Td (heterogeneous population composed of cells corresponding to various stages of) Tj
+0 -12 Td (differentiation, we established knock-in ES cell lines in which genes for fluorescent) Tj
+0 -12 Td (proteins were inserted into the Rex1 and Oct3/4 gene loci to visualize the expression of) Tj
+0 -12 Td (these genes. We found that undifferentiated ES cells included at least two different) Tj
+0 -12 Td (populations, Rex1\(+\)/Oct3/4\(+\) cells and Rex1\(-\)/Oct3/4\(+\) cells. The Rex1\(-\)/Oct3/4\(+\) and) Tj
+0 -12 Td (Rex1\(+\)/Oct3/4\(+\) populations could convert into each other in the presence of LIF. In) Tj
+0 -12 Td (accordance with our assumption that Rex1\(+\)/Oct3/4\(+\) cells and Rex1\(-\)/Oct3/4\(+\) cells have) Tj
+0 -12 Td (characteristics similar to those of ICM and early-PrE cells, Rex1\(+\)/Oct3/4\(+\) cells) Tj
+0 -12 Td (predominantly differentiated into primitive ectoderm and contributed to chimera formation,) Tj
+0 -12 Td (whereas Rex1\(-\)/Oct3/4\(+\) cells differentiated into cells of the somatic lineage more) Tj
+0 -12 Td (efficiently than non-fractionated ES cells in vitro and showed poor ability to contribute to) Tj
+0 -12 Td (chimera formation. These results confirmed that undifferentiated ES cell culture contains) Tj
+0 -12 Td (subpopulations corresponding to ICM, epiblast and PrE.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2695
+%%EOF

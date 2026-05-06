@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1471 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24670522) Tj
+0 -12 Td (Title: R93W mutation in Orai1 causes impaired calcium influx in platelets.) Tj
+0 -12 Td () Tj
+0 -12 Td (The intracellular Ca\(2+\) concentration of many nonexcitable cells is regulated by calcium) Tj
+0 -12 Td (store release and store-operated calcium entry \(SOCE\). In platelets, STIM1 was recently) Tj
+0 -12 Td (identified as the main calcium sensor expressed in the endoplasmic reticulum. To evaluate) Tj
+0 -12 Td (the role of the SOC channel moiety, Orai1, in platelet SOCE, we generated mice expressing a) Tj
+0 -12 Td (mutated, inactive form of Orai1 in blood cells only \(Orai1\(R93W\)\). Platelets expressing) Tj
+0 -12 Td (Orai1\(R93W\) were characterized by markedly reduced SOCE and impaired agonist-induced) Tj
+0 -12 Td (increases in [Ca\(2+\)]\(i\). Orai1\(R93W\) platelets showed reduced integrin activation and) Tj
+0 -12 Td (impaired degranulation when stimulated with low agonist concentrations under static) Tj
+0 -12 Td (conditions. This defect, however, did not significantly affect the ability of Orai1\(R93W\)) Tj
+0 -12 Td (platelets to aggregate or to adhere to collagen under arterial flow conditions ex vivo. In) Tj
+0 -12 Td (contrast, these adherent Orai1\(R93W\) platelets were defective in surface phosphatidylserine) Tj
+0 -12 Td (exposure, suggesting that Orai1 is crucial for the platelets' procoagulant response rather) Tj
+0 -12 Td (than for other Ca\(2+\)-dependent cellular responses.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1834
+%%EOF

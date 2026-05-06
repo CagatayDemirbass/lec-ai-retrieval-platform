@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2230 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25263810) Tj
+0 -12 Td (Title: The BRRF1 early gene of Epstein-Barr virus encodes a transcription factor that enhances induction of lytic infection by BRLF1.) Tj
+0 -12 Td () Tj
+0 -12 Td (The switch from the latent to the lytic form of Epstein-Barr virus \(EBV\) infection is) Tj
+0 -12 Td (mediated by expression of the viral immediate-early \(IE\) proteins, BZLF1 \(Z\) and BRLF1 \(R\).) Tj
+0 -12 Td (An EBV early protein, BRRF1 \(Na\), is encoded by the opposite strand of the BRLF1 intron, but) Tj
+0 -12 Td (the function of this nuclear protein in the viral life cycle is unknown. Here we demonstrate) Tj
+0 -12 Td (that Na enhances the R-mediated induction of lytic EBV infection in 293 cells latently) Tj
+0 -12 Td (infected with a recombinant EBV \(R-KO\) defective for the expression of both R and Na. Na) Tj
+0 -12 Td (also enhances R-induced lytic infections in a gastric carcinoma line \(AGS\) carrying the R-KO) Tj
+0 -12 Td (virus, although it has no effect in a Burkitt lymphoma line \(BL-30\) stably infected with the) Tj
+0 -12 Td (same mutant virus. We show that Na is a transcription factor that increases the ability of R) Tj
+0 -12 Td (to activate Z expression from the R-KO viral genome in 293 cells and that Na by itself) Tj
+0 -12 Td (activates the Z promoter \(Zp\) in EBV-negative cells. Na activation of Zp requires a CRE) Tj
+0 -12 Td (motif \(ZII\), and a consensus CRE motif is sufficient to transfer Na responsiveness to the) Tj
+0 -12 Td (heterologous E1b promoter. Furthermore, we show that Na enhances the transactivator function) Tj
+0 -12 Td (of a Gal4-c-Jun fusion protein but does not increase the transactivator function of other) Tj
+0 -12 Td (transcription factors \(including ATF-1, ATF-2, and CREB\) known to bind CRE motifs. Na) Tj
+0 -12 Td (expression in cells results in increased levels of a hyperphosphorylated form of c-Jun,) Tj
+0 -12 Td (suggesting a mechanism by which Na activates c-Jun. Our results indicate that Na is a) Tj
+0 -12 Td (transcription factor that activates the EBV Zp IE promoter through its effects on c-Jun and) Tj
+0 -12 Td (suggest that Na cooperates with BRLF1 to induce the lytic form of EBV infection in certain) Tj
+0 -12 Td (cell types.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2593
+%%EOF

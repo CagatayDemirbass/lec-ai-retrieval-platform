@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2415 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24721866) Tj
+0 -12 Td (Title: Activation of AMP-activated protein kinase suppresses oxidized low-density lipoprotein-induced macrophage proliferation.) Tj
+0 -12 Td () Tj
+0 -12 Td (Macrophage-derived foam cells play important roles in the progression of atherosclerosis. We) Tj
+0 -12 Td (reported previously that ERK1/2-dependent granulocyte/macrophage colony-stimulating factor) Tj
+0 -12 Td (\(GM-CSF\) expression, leading to p38 MAPK/ Akt signaling, is important for oxidized low) Tj
+0 -12 Td (density lipoprotein \(Ox-LDL\)-induced macrophage proliferation. Here, we investigated whether) Tj
+0 -12 Td (activation of AMP-activated protein kinase \(AMPK\) could suppress macrophage proliferation.) Tj
+0 -12 Td (Ox-LDL-induced proliferation of mouse peritoneal macrophages was assessed by [\(3\)H]thymidine) Tj
+0 -12 Td (incorporation and cell counting assays. The proliferation was significantly inhibited by the) Tj
+0 -12 Td (AMPK activator 5-aminoimidazole-4-carboxamide ribonucleoside \(AICAR\) and restored by) Tj
+0 -12 Td (dominant-negative AMPKalpha1, suggesting that AMPK activation suppressed macrophage) Tj
+0 -12 Td (proliferation. AICAR partially suppressed Ox-LDL-induced ERK1/2 phosphorylation and GM-CSF) Tj
+0 -12 Td (expression, suggesting that another mechanism is also involved in the AICAR-mediated) Tj
+0 -12 Td (suppression of macrophage proliferation. AICAR suppressed GM-CSF-induced macrophage) Tj
+0 -12 Td (proliferation without suppressing p38 MAPK/Akt signaling. GM-CSF suppressed p53) Tj
+0 -12 Td (phosphorylation and expression and induced Rb phosphorylation. Overexpression of p53 or) Tj
+0 -12 Td (p27\(kip\) suppressed GM-CSF-induced macrophage proliferation. AICAR induced cell cycle) Tj
+0 -12 Td (arrest, increased p53 phosphorylation and expression, and suppressed GM-CSF-induced Rb) Tj
+0 -12 Td (phosphorylation via AMPK activation. Moreover, AICAR induced p21\(cip\) and p27\(kip\)) Tj
+0 -12 Td (expression via AMPK activation, and small interfering RNA \(siRNA\) of p21\(cip\) and p27\(kip\)) Tj
+0 -12 Td (restored AICAR-mediated suppression of macrophage proliferation. In conclusion, AMPK) Tj
+0 -12 Td (activation suppressed Ox-LDL-induced macrophage proliferation by suppressing GM-CSF) Tj
+0 -12 Td (expression and inducing cell cycle arrest. These effects of AMPK activation may represent) Tj
+0 -12 Td (therapeutic targets for atherosclerosis.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2778
+%%EOF

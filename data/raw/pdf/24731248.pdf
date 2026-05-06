@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1220 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24731248) Tj
+0 -12 Td (Title: Tet proteins can convert 5-methylcytosine to 5-formylcytosine and 5-carboxylcytosine.) Tj
+0 -12 Td () Tj
+0 -12 Td (5-methylcytosine \(5mC\) in DNA plays an important role in gene expression, genomic) Tj
+0 -12 Td (imprinting, and suppression of transposable elements. 5mC can be converted to) Tj
+0 -12 Td (5-hydroxymethylcytosine \(5hmC\) by the Tet \(ten eleven translocation\) proteins. Here, we show) Tj
+0 -12 Td (that, in addition to 5hmC, the Tet proteins can generate 5-formylcytosine \(5fC\) and) Tj
+0 -12 Td (5-carboxylcytosine \(5caC\) from 5mC in an enzymatic activity-dependent manner. Furthermore,) Tj
+0 -12 Td (we reveal the presence of 5fC and 5caC in genomic DNA of mouse embryonic stem cells and) Tj
+0 -12 Td (mouse organs. The genomic content of 5hmC, 5fC, and 5caC can be increased or reduced through) Tj
+0 -12 Td (overexpression or depletion of Tet proteins. Thus, we identify two previously unknown) Tj
+0 -12 Td (cytosine derivatives in genomic DNA as the products of Tet proteins. Our study raises the) Tj
+0 -12 Td (possibility that DNA demethylation may occur through Tet-catalyzed oxidation followed by) Tj
+0 -12 Td (decarboxylation.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1583
+%%EOF

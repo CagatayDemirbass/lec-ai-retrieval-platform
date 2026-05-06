@@ -1,0 +1,16 @@
+{
+  "source": "BEIR SciFact",
+  "source_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "raw_files": {
+    "text": 3500,
+    "pdf": 300,
+    "csv": 28,
+    "total_files": 3828
+  },
+  "retrieval_documents_represented": 5183,
+  "notes": [
+    "Text/PDF/CSV files are derived from the public BEIR SciFact corpus.",
+    "CSV files contain multiple corpus rows so a row-aware CSV loader can index each row.",
+    "The original BEIR corpus, queries, and qrels remain unchanged under data/external/beir."
+  ]
+}

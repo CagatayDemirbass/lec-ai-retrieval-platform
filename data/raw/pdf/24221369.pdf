@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1552 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24221369) Tj
+0 -12 Td (Title: A Conserved Histidine in the RNA Sensor RIG-I Controls Immune Tolerance to N1-2'O-Methylated Self RNA.) Tj
+0 -12 Td () Tj
+0 -12 Td (The cytosolic helicase retinoic acid-inducible gene-I \(RIG-I\) initiates immune responses to) Tj
+0 -12 Td (most RNA viruses by detecting viral 5'-triphosphorylated RNA \(pppRNA\). Although endogenous) Tj
+0 -12 Td (mRNA is also 5'-triphosphorylated, backbone modifications and the 5'-ppp-linked) Tj
+0 -12 Td (methylguanosine \(\(m7\)G\) cap prevent immunorecognition. Here we show that the methylation) Tj
+0 -12 Td (status of endogenous capped mRNA at the 5'-terminal nucleotide \(N1\) was crucial to prevent) Tj
+0 -12 Td (RIG-I activation. Moreover, we identified a single conserved amino acid \(H830\) in the RIG-I) Tj
+0 -12 Td (RNA binding pocket as the mediator of steric exclusion of N1-2'O-methylated RNA. H830A) Tj
+0 -12 Td (alteration \(RIG-I\(H830A\)\) restored binding of N1-2'O-methylated pppRNA. Consequently,) Tj
+0 -12 Td (endogenous mRNA activated the RIG-I\(H830A\) mutant but not wild-type RIG-I. Similarly,) Tj
+0 -12 Td (knockdown of the endogenous N1-2'O-methyltransferase led to considerable RIG-I stimulation) Tj
+0 -12 Td (in the absence of exogenous stimuli. Studies involving yellow-fever-virus-encoded) Tj
+0 -12 Td (2'O-methyltransferase and RIG-I\(H830A\) revealed that viruses exploit this mechanism to) Tj
+0 -12 Td (escape RIG-I. Our data reveal a new role for cap N1-2'O-methylation in RIG-I tolerance of) Tj
+0 -12 Td (self-RNA.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1915
+%%EOF

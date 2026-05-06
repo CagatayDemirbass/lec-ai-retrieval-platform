@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1718 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24307695) Tj
+0 -12 Td (Title: Genetic analysis of an ARS element from the fission yeast Schizosaccharomyces pombe.) Tj
+0 -12 Td () Tj
+0 -12 Td (ARS \(autonomously replicating sequence\) elements are DNA fragments that can function as) Tj
+0 -12 Td (origins of DNA replication in yeast. We report the first fine-structure analysis of ars1, an) Tj
+0 -12 Td (ARS element of the fission yeast Schizosaccharomyces pombe. Characterization of a series of) Tj
+0 -12 Td (nested deletion mutations indicated that the minimal fragment of DNA encompassing ars1 is) Tj
+0 -12 Td (surprisingly large. No fragment < 650 bp retained significant ARS activity. Analysis of) Tj
+0 -12 Td (deletion and substitution mutations scanning the entire minimal ars1 identified a single) Tj
+0 -12 Td (essential 50 bp fragment \(segment 1\). Only one other 50 bp mutation reduced activity as much) Tj
+0 -12 Td (as 5-fold and most deletions were without effect. Thus, the minimal ars1 is composed of two) Tj
+0 -12 Td (general types of genetic elements, a small segment that is absolutely required for efficient) Tj
+0 -12 Td (ARS activity and a much larger region that is tolerant of internal structural alterations.) Tj
+0 -12 Td (Higher resolution analysis of segment 1 defined a critical 30 bp A/T-rich segment which) Tj
+0 -12 Td (appears to contain redundant genetic elements. Schizosaccharomyces pombe ars1 promoted high) Tj
+0 -12 Td (frequency transformation in the budding yeast S.cerevisiae but this heterologous activity) Tj
+0 -12 Td (was not dependent on segment 1. Our analysis indicates that the functional elements required) Tj
+0 -12 Td (for ARS function in S.pombe and S.cerevisiae are clearly different.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2081
+%%EOF

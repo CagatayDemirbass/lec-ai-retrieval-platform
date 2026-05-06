@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1919 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25041967) Tj
+0 -12 Td (Title: Human artificial chromosomes with alpha satellite-based de novo centromeres show increased frequency of nondisjunction and anaphase lag.) Tj
+0 -12 Td () Tj
+0 -12 Td (Human artificial chromosomes have been used to model requirements for human chromosome) Tj
+0 -12 Td (segregation and to explore the nature of sequences competent for centromere function. Normal) Tj
+0 -12 Td (human centromeres require specialized chromatin that consists of alpha satellite DNA) Tj
+0 -12 Td (complexed with epigenetically modified histones and centromere-specific proteins. While) Tj
+0 -12 Td (several types of alpha satellite DNA have been used to assemble de novo centromeres in) Tj
+0 -12 Td (artificial chromosome assays, the extent to which they fully recapitulate normal centromere) Tj
+0 -12 Td (function has not been explored. Here, we have used two kinds of alpha satellite DNA, DXZ1) Tj
+0 -12 Td (\(from the X chromosome\) and D17Z1 \(from chromosome 17\), to generate human artificial) Tj
+0 -12 Td (chromosomes. Although artificial chromosomes are mitotically stable over many months in) Tj
+0 -12 Td (culture, when we examined their segregation in individual cell divisions using an anaphase) Tj
+0 -12 Td (assay, artificial chromosomes exhibited more segregation errors than natural human) Tj
+0 -12 Td (chromosomes \(P < 0.001\). Naturally occurring, but abnormal small ring chromosomes derived) Tj
+0 -12 Td (from chromosome 17 and the X chromosome also missegregate more than normal chromosomes,) Tj
+0 -12 Td (implicating overall chromosome size and/or structure in the fidelity of chromosome) Tj
+0 -12 Td (segregation. As different artificial chromosomes missegregate over a fivefold range, the) Tj
+0 -12 Td (data suggest that variable centromeric DNA content and/or epigenetic assembly can influence) Tj
+0 -12 Td (the mitotic behavior of artificial chromosomes.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2282
+%%EOF

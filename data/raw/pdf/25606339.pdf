@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2134 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25606339) Tj
+0 -12 Td (Title: Toll-like receptor-3 mediates HIV-1 transactivation via NF?B and JNK pathways and histone acetylation, but prolonged activation suppresses Tat and HIV-1 replication.) Tj
+0 -12 Td () Tj
+0 -12 Td (TLR3 has been implicated in the pathogenesis of several viral infections, including SIV- and) Tj
+0 -12 Td (HIV-1-induced inflammation and AIDS. However the molecular mechanisms of these TLR3-mediated) Tj
+0 -12 Td (effects are not known, and it is not known whether HIV interacts with cellular TLR3 to) Tj
+0 -12 Td (affect disease process. Here we investigate the effects of TLR3 ligands on HIV-1) Tj
+0 -12 Td (transactivation using both primary human macrophages and cells containing integrated copies) Tj
+0 -12 Td (of the HIV-1 promoter. We demonstrate that TLR3 activation induced upregulation of) Tj
+0 -12 Td (transcription factors such as c-Jun, CCAAT/enhancer-binding protein alpha \(CEBPA\), signal) Tj
+0 -12 Td (transducer and activator of transcription \(STAT\)-1, STAT-2, RELB, and nuclear factor) Tj
+0 -12 Td (kappa-B1 \(NF?B1\), most of which are known to regulate the HIV promoter activity. We also) Tj
+0 -12 Td (demonstrate that TLR3 activation increased HIV-1 transactivation via the c-Jun N-terminal) Tj
+0 -12 Td (kinase \(JNK\) and NF?B pathways. This was associated with epigenetic modifications, including) Tj
+0 -12 Td (decreased histone deacetylase activity, increased histone acetyl transferase \(HAT\) activity,) Tj
+0 -12 Td (and increased acetylation of histones H3 and H4 at lysine residues in the nucleosome-0 and) Tj
+0 -12 Td (nucleosome-1 of the HIV-1 promoter. However, prolonged TLR3 activation decreased HIV-1) Tj
+0 -12 Td (transactivation, decreased HAT activity and Tat transcription, and suppressed viral) Tj
+0 -12 Td (replication. Overall, data suggests that TLR3 can act as viral sensor to mediate viral) Tj
+0 -12 Td (transactivation, cellular signaling, innate immune response, and inflammation in HIV-) Tj
+0 -12 Td (infected humans. Our study provides novel insights into the molecular basis for these) Tj
+0 -12 Td (TLR3-mediated effects.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2497
+%%EOF

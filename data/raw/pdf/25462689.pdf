@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1936 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25462689) Tj
+0 -12 Td (Title: Genetic and physical analysis of double-strand break repair and recombination in Saccharomyces cerevisiae.) Tj
+0 -12 Td () Tj
+0 -12 Td (We have investigated HO endonuclease-induced double-strand break \(DSB\) recombination and) Tj
+0 -12 Td (repair in a LACZ duplication plasmid in yeast. A 117-bp MATa fragment, embedded in one copy) Tj
+0 -12 Td (of LACZ, served as a site for initiation of a DSB when HO endonuclease was expressed. The) Tj
+0 -12 Td (DSB could be repaired using wild-type sequences located on a second, promoterless, copy of) Tj
+0 -12 Td (LACZ on the same plasmid. In contrast to normal mating-type switching, crossing-over) Tj
+0 -12 Td (associated with gene conversion occurred at least 50% of the time. The proportion of) Tj
+0 -12 Td (conversion events accompanied by exchange was greater when the two copies of LACZ were in) Tj
+0 -12 Td (direct orientation \(80%\), than when inverted \(50%\). In addition, the fraction of plasmids) Tj
+0 -12 Td (lost was significantly greater in the inverted orientation. The kinetics of appearance of) Tj
+0 -12 Td (intermediates and final products were also monitored. The repair of the DSB is slow,) Tj
+0 -12 Td (requiring at least an hour from the detection of the HO-cut fragments to completion of) Tj
+0 -12 Td (repair. Surprisingly, the appearance of the two reciprocal products of crossing over did not) Tj
+0 -12 Td (occur with the same kinetics. For example, when the two LACZ sequences were in the direct) Tj
+0 -12 Td (orientation, the HO-induced formation of a large circular deletion product was not) Tj
+0 -12 Td (accompanied by the appearance of a small circular reciprocal product. We suggest that these) Tj
+0 -12 Td (differences may reflect two kinetically separable processes, one involving only one cut end) Tj
+0 -12 Td (and the other resulting from the concerted participation of both ends of the DSB.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2299
+%%EOF

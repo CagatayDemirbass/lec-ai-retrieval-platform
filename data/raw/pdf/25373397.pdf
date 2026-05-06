@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2125 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25373397) Tj
+0 -12 Td (Title: Four newly located pseudouridylate residues in Escherichia coli 23S ribosomal RNA are all at the peptidyltransferase center: analysis by the application of a new sequencing technique.) Tj
+0 -12 Td () Tj
+0 -12 Td (A new technique has been developed for the facile location of pseudouridylate \(psi\) residues) Tj
+0 -12 Td (in any RNA molecule. The method uses two known modification procedures which in combination) Tj
+0 -12 Td (uniquely identify U residues which have been converted into psi. The first procedure) Tj
+0 -12 Td (involves reaction of all U-like and G-like residues with) Tj
+0 -12 Td (N-cyclohexyl-N'-beta-\(4-methylmorpholinium\)ethylcarbodiimide p-tosylate \(CMC\), followed by) Tj
+0 -12 Td (alkaline removal of all CMC groups except those linked to the N3 of psi. This stops reverse) Tj
+0 -12 Td (transcription, resulting in a gel band which identifies the U residue. The second procedure) Tj
+0 -12 Td (is uridine-specific hydrazinolysis which cleaves the RNA chain at all U residues and) Tj
+0 -12 Td (produces a gel band upon reverse transcription. psi residues, being resistant to) Tj
+0 -12 Td (hydrazinolysis, are not cleaved and do not stop reverse transcription. This leads to the) Tj
+0 -12 Td (absence of a band at psi residues. The combined method can also distinguish psi from) Tj
+0 -12 Td (5-methyluridine, 4-thiouridine, uridine-5-oxyacetic acid, and) Tj
+0 -12 Td (2-thio-5-methylaminomethyluridine as shown by treating rRNA and tRNA species known to) Tj
+0 -12 Td (contain these modified bases at defined sites. By this procedure, four new sites for psi in) Tj
+0 -12 Td (Escherichia coli 23S RNA were discovered, and one was disproven. The four new sites are at) Tj
+0 -12 Td (positions 2457, 2504, 2580, and 2605. The erroneous site is at position 2555. These four new) Tj
+0 -12 Td (psi residues, which are all in or within 2-3 residues of the peptidyltransferase ring, are) Tj
+0 -12 Td (thus in a position to play a functional and/or structural role at the peptidyltransferase) Tj
+0 -12 Td (center.\(ABSTRACT TRUNCATED AT 250 WORDS\)) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2488
+%%EOF

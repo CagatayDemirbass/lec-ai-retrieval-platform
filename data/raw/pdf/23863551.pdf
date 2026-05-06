@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1801 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23863551) Tj
+0 -12 Td (Title: Feedback upregulation of HER3 \(ErbB3\) expression and activity attenuates antitumor effect of PI3K inhibitors.) Tj
+0 -12 Td () Tj
+0 -12 Td (We examined the effects of an inhibitor of PI3K, XL147, against human breast cancer cell) Tj
+0 -12 Td (lines with constitutive PI3K activation. Treatment with XL147 resulted in dose-dependent) Tj
+0 -12 Td (inhibition of cell growth and levels of pAKT and pS6, signal transducers in the PI3K/AKT/TOR) Tj
+0 -12 Td (pathway. In HER2-overexpressing cells, inhibition of PI3K was followed by up-regulation of) Tj
+0 -12 Td (expression and phosphorylation of multiple receptor tyrosine kinases, including HER3.) Tj
+0 -12 Td (Knockdown of FoxO1 and FoxO3a transcription factors suppressed the induction of HER3, InsR,) Tj
+0 -12 Td (IGF1R, and FGFR2 mRNAs upon inhibition of PI3K. In HER2\(+\) cells, knockdown of HER3 with) Tj
+0 -12 Td (siRNA or cotreatment with the HER2 inhibitors trastuzumab or lapatinib enhanced) Tj
+0 -12 Td (XL147-induced cell death and inhibition of pAKT and pS6. Trastuzumab and lapatinib each) Tj
+0 -12 Td (synergized with XL147 for inhibition of pAKT and growth of established BT474 xenografts.) Tj
+0 -12 Td (These data suggest that PI3K antagonists will inhibit AKT and relieve suppression of) Tj
+0 -12 Td (receptor tyrosine kinase expression and their activity. Relief of this feedback limits the) Tj
+0 -12 Td (sustained inhibition of the PI3K/AKT pathway and attenuates the response to these agents. As) Tj
+0 -12 Td (a result, PI3K pathway inhibitors may have limited clinical activity overall if used as) Tj
+0 -12 Td (single agents. In patients with HER2-overexpressing breast cancer, PI3K inhibitors should be) Tj
+0 -12 Td (used in combination with HER2/HER3 antagonists.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2164
+%%EOF

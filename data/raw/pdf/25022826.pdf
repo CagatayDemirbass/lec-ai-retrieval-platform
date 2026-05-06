@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1841 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25022826) Tj
+0 -12 Td (Title: AFF1 and AFF4 differentially regulate the osteogenic differentiation of human MSCs) Tj
+0 -12 Td () Tj
+0 -12 Td (AFF1 and AFF4 belong to the AFF \(AF4/FMR2\) family of proteins, which function as scaffolding) Tj
+0 -12 Td (proteins linking two different transcription elongation factors, positive elongation factor) Tj
+0 -12 Td (b \(P-TEFb\) and ELL1/2, in super elongation complexes \(SECs\). Both AFF1 and AFF4 regulate) Tj
+0 -12 Td (gene transcription through elongation and chromatin remodeling. However, their function in) Tj
+0 -12 Td (the osteogenic differentiation of mesenchymal stem cells \(MSCs\) is unknown. In this study,) Tj
+0 -12 Td (we show that small interfering RNA \(siRNA\)-mediated depletion of AFF1 in human MSCs leads to) Tj
+0 -12 Td (increased alkaline phosphatase \(ALP\) activity, enhanced mineralization and upregulated) Tj
+0 -12 Td (expression of osteogenic-related genes. On the contrary, depletion of AFF4 significantly) Tj
+0 -12 Td (inhibits the osteogenic potential of MSCs. In addition, we confirm that overexpression of) Tj
+0 -12 Td (AFF1 and AFF4 differentially affects osteogenic differentiation in vitro and MSC-mediated) Tj
+0 -12 Td (bone formation in vivo. Mechanistically, we find that AFF1 regulates the expression of DKK1) Tj
+0 -12 Td (via binding to its promoter region. Depletion of DKK1 in HA-AFF1-overexpressing MSCs) Tj
+0 -12 Td (abrogates the impairment of osteogenic differentiation. Moreover, we detect that AFF4 is) Tj
+0 -12 Td (enriched in the promoter region of ID1. AFF4 knockdown blunts the BRE luciferase activity,) Tj
+0 -12 Td (SP7 expression and ALP activity induced by BMP2 treatment. In conclusion, our data indicate) Tj
+0 -12 Td (that AFF1 and AFF4 differentially regulate the osteogenic differentiation of human MSCs.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2204
+%%EOF

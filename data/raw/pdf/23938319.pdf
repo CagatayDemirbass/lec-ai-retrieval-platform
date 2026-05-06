@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2620 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23938319) Tj
+0 -12 Td (Title: Characterization of the interaction between retinoic acid receptor/retinoid X receptor \(RAR/RXR\) heterodimers and transcriptional coactivators through structural and fluorescence anisotropy studies.) Tj
+0 -12 Td () Tj
+0 -12 Td (Retinoid receptors \(RARs and RXRs\) are ligand-activated transcription factors that regulate) Tj
+0 -12 Td (the transcription of target genes by recruiting coregulator complexes at cognate promoters.) Tj
+0 -12 Td (To understand the effects of heterodimerization and ligand binding on coactivator) Tj
+0 -12 Td (recruitment, we solved the crystal structure of the complex between the RARbeta/RXRalpha) Tj
+0 -12 Td (ligand-binding domain heterodimer, its 9-cis retinoic acid ligand, and an LXXLL-containing) Tj
+0 -12 Td (peptide \(termed NR box 2\) derived from the nuclear receptor interaction domain \(NID\) of the) Tj
+0 -12 Td (TRAP220 coactivator. In parallel, we measured the binding affinities of the isolated NR box) Tj
+0 -12 Td (2 peptide or the full-length NID of the coactivator SRC-1 for retinoid receptors in the) Tj
+0 -12 Td (presence of various types of ligands. Our correlative analysis of three-dimensional) Tj
+0 -12 Td (structures and fluorescence data reveals that heterodimerization does not significantly) Tj
+0 -12 Td (alter the structure of individual subunits or their intrinsic capacity to interact with NR) Tj
+0 -12 Td (box 2. Similarly, we show that the ability of a protomer to recruit NR box 2 does not vary) Tj
+0 -12 Td (as a function of the ligand binding status of the partner receptor. In contrast, the) Tj
+0 -12 Td (strength of the overall association between the heterodimer and the full-length SRC-1 NID is) Tj
+0 -12 Td (dictated by the combinatorial action of RAR and RXR ligands, the simultaneous presence of) Tj
+0 -12 Td (the two receptor agonists being required for highest binding affinity. We identified an) Tj
+0 -12 Td (LXXLL peptide-driven mechanism by which the concerted reorientation of three phenylalanine) Tj
+0 -12 Td (side chains generates an "aromatic clamp" that locks the RXR activation helix H12 in the) Tj
+0 -12 Td (transcriptionally active conformation. Finally, we show how variations of helix H11-ligand) Tj
+0 -12 Td (interactions can alter the communication pathway linking helices H11, H12, and the) Tj
+0 -12 Td (connecting loop L11-12 to the coactivator-binding site. Together, our results reveal) Tj
+0 -12 Td (molecular and structural features that impact on the ligand-dependent interaction of the) Tj
+0 -12 Td (RAR/RXR heterodimer with nuclear receptor coactivators.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2983
+%%EOF

@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1318 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23972114) Tj
+0 -12 Td (Title: Phosphorylation of the autophagy receptor optineurin restricts Salmonella growth.) Tj
+0 -12 Td () Tj
+0 -12 Td (Selective autophagy can be mediated via receptor molecules that link specific cargoes to the) Tj
+0 -12 Td (autophagosomal membranes decorated by ubiquitin-like microtubule-associated protein light) Tj
+0 -12 Td (chain 3 \(LC3\) modifiers. Although several autophagy receptors have been identified, little) Tj
+0 -12 Td (is known about mechanisms controlling their functions in vivo. In this work, we found that) Tj
+0 -12 Td (phosphorylation of an autophagy receptor, optineurin, promoted selective autophagy of) Tj
+0 -12 Td (ubiquitin-coated cytosolic Salmonella enterica. The protein kinase TANK binding kinase 1) Tj
+0 -12 Td (\(TBK1\) phosphorylated optineurin on serine-177, enhancing LC3 binding affinity and) Tj
+0 -12 Td (autophagic clearance of cytosolic Salmonella. Conversely, ubiquitin- or LC3-binding) Tj
+0 -12 Td (optineurin mutants and silencing of optineurin or TBK1 impaired Salmonella autophagy,) Tj
+0 -12 Td (resulting in increased intracellular bacterial proliferation. We propose that) Tj
+0 -12 Td (phosphorylation of autophagy receptors might be a general mechanism for regulation of cargo-) Tj
+0 -12 Td (selective autophagy.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1681
+%%EOF

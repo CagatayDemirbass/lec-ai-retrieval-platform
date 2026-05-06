@@ -1,0 +1,31 @@
+{
+  "dataset": "scifact",
+  "raw_input_dir": "data/raw",
+  "state_db": "data/processed/retrieval_state.sqlite3",
+  "index_dir": "data/processed/indexes",
+  "chunking": {
+    "target_words": 180,
+    "overlap_words": 40
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "batch_size": 64,
+    "cache_dir": "models"
+  },
+  "hybrid": {
+    "bm25_weight": 0.45,
+    "semantic_weight": 0.55,
+    "rrf_k": 60,
+    "candidate_pool": 100
+  },
+  "reranker": {
+    "enabled": true,
+    "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "top_n": 30
+  },
+  "evaluation": {
+    "qrels_path": "data/external/beir/scifact/qrels/test.tsv",
+    "queries_path": "data/external/beir/scifact/queries.jsonl",
+    "metrics": ["recall@5", "recall@10", "recall@50", "mrr@10", "ndcg@10", "latency_p50", "latency_p95"]
+  }
+}

@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1311 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25089501) Tj
+0 -12 Td (Title: A tumor necrosis factor-??mediated pathway promoting autosomal dominant polycystic kidney disease) Tj
+0 -12 Td () Tj
+0 -12 Td (Autosomal dominant polycystic kidney disease \(ADPKD\) is caused by heterozygous mutations in) Tj
+0 -12 Td (either PKD1 or PKD2, genes that encode polycystin-1 and polycystin-2, respectively. We show) Tj
+0 -12 Td (here that tumor necrosis factor-? \(TNF-?\), an inflammatory cytokine present in the cystic) Tj
+0 -12 Td (fluid of humans with ADPKD, disrupts the localization of polycystin-2 to the plasma membrane) Tj
+0 -12 Td (and primary cilia through a scaffold protein, FIP2, which is induced by TNF-?. Treatment of) Tj
+0 -12 Td (mouse embryonic kidney organ cultures with TNF-? resulted in formation of cysts, and this) Tj
+0 -12 Td (effect was exacerbated in the Pkd2+/? kidneys. TNF-? also stimulated cyst formation in vivo) Tj
+0 -12 Td (in Pkd2+/? mice. In contrast, treatment of Pkd2+/? mice with the TNF-? inhibitor etanercept) Tj
+0 -12 Td (prevented cyst formation. These data reveal a pathway connecting TNF-? signaling,) Tj
+0 -12 Td (polycystins and cystogenesis, the activation of which may reduce functional polycystin-2) Tj
+0 -12 Td (below a critical threshold, precipitating the ADPKD cellular phenotype.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1674
+%%EOF

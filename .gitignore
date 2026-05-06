@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+data/processed/
+indexes/
+logs/
+*.sqlite3
+*.db

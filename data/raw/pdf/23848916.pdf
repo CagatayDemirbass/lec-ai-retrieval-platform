@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2201 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23848916) Tj
+0 -12 Td (Title: Oridonin, a diterpenoid purified from Rabdosia rubescens, inhibits the proliferation of cells from lymphoid malignancies in association with blockade of the NF-kappa B signal pathways.) Tj
+0 -12 Td () Tj
+0 -12 Td (This study found that oridonin, a natural diterpenoid purified from Rabdosia rubescens,) Tj
+0 -12 Td (inhibited growth of multiple myeloma \(MM; U266, RPMI8226\), acute lymphoblastic T-cell) Tj
+0 -12 Td (leukemia \(Jurkat\), and adult T-cell leukemia \(MT-1\) cells with an effective dose that) Tj
+0 -12 Td (inhibited 50% of target cells \(ED50\) ranging from 0.75 to 2.7 microg/mL. Terminal) Tj
+0 -12 Td (deoxynucleotidyltransferase-mediated dUTP nick end labeling staining showed that oridonin) Tj
+0 -12 Td (caused apoptosis of MT-1 cells in a time-dependent manner. We explored effects of oridonin) Tj
+0 -12 Td (on antiapoptotic Bcl-2 family members and found that it down-regulated levels of Mcl-1 and) Tj
+0 -12 Td (BCL-x\(L\), but not Bcl-2 protein, in both MT-1 and RPMI8226 cells. Further studies found that) Tj
+0 -12 Td (oridonin inhibited nuclear factor-kappa B \(NF-kappa B\) DNA-binding activity in these cells) Tj
+0 -12 Td (as measured by luciferase reporter gene, ELISA-based, and electrophoretic mobility shift) Tj
+0 -12 Td (assays. Oridonin also blocked tumor necrosis factor-alpha- and lipopolysaccharide-stimulated) Tj
+0 -12 Td (NF-kappa B activity in Jurkat cells as well as RAW264.7 murine macrophages. Of note,) Tj
+0 -12 Td (oridonin decreased survival of freshly isolated adult T-cell leukemia \(three samples\), acute) Tj
+0 -12 Td (lymphoblastic leukemia \(one sample\), chronic lymphocytic leukemia \(one sample\), non-) Tj
+0 -12 Td (Hodgkin's lymphoma \(three samples\), and MM \(four samples\) cells from patients in association) Tj
+0 -12 Td (with inhibition of NF-kappa B DNA-binding activity. On the other hand, oridonin did not) Tj
+0 -12 Td (affect survival of normal lymphoid cells from healthy volunteers. Taken together, oridonin) Tj
+0 -12 Td (might be useful as adjunctive therapy for individuals with lymphoid malignancies, including) Tj
+0 -12 Td (the lethal disease adult T-cell leukemia.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2564
+%%EOF

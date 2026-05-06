@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1980 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25124117) Tj
+0 -12 Td (Title: Massive activation of archaeal defense genes during viral infection.) Tj
+0 -12 Td () Tj
+0 -12 Td (Archaeal viruses display unusually high genetic and morphological diversity. Studies of) Tj
+0 -12 Td (these viruses proved to be instrumental for the expansion of knowledge on viral diversity) Tj
+0 -12 Td (and evolution. The Sulfolobus islandicus rod-shaped virus 2 \(SIRV2\) is a model to study) Tj
+0 -12 Td (virus-host interactions in Archaea. It is a lytic virus that exploits a unique egress) Tj
+0 -12 Td (mechanism based on the formation of remarkable pyramidal structures on the host cell) Tj
+0 -12 Td (envelope. Using whole-transcriptome sequencing, we present here a global map defining host) Tj
+0 -12 Td (and viral gene expression during the infection cycle of SIRV2 in its hyperthermophilic host) Tj
+0 -12 Td (S. islandicus LAL14/1. This information was used, in combination with a yeast two-hybrid) Tj
+0 -12 Td (analysis of SIRV2 protein interactions, to advance current understanding of viral gene) Tj
+0 -12 Td (functions. As a consequence of SIRV2 infection, transcription of more than one-third of S.) Tj
+0 -12 Td (islandicus genes was differentially regulated. While expression of genes involved in cell) Tj
+0 -12 Td (division decreased, those genes playing a role in antiviral defense were activated on a) Tj
+0 -12 Td (large scale. Expression of genes belonging to toxin-antitoxin and clustered regularly) Tj
+0 -12 Td (interspaced short palindromic repeat \(CRISPR\)-Cas systems was specifically pronounced. The) Tj
+0 -12 Td (observed different degree of activation of various CRISPR-Cas systems highlights the) Tj
+0 -12 Td (specialized functions they perform. The information on individual gene expression and) Tj
+0 -12 Td (activation of antiviral defense systems is expected to aid future studies aimed at detailed) Tj
+0 -12 Td (understanding of the functions and interplay of these systems in vivo.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2343
+%%EOF

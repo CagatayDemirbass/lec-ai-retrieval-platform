@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1171 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24742375) Tj
+0 -12 Td (Title: Tunable signal processing through modular control of transcription factor translocation.) Tj
+0 -12 Td () Tj
+0 -12 Td (Signaling pathways can induce different dynamics of transcription factor \(TF\) activation. We) Tj
+0 -12 Td (explored how TFs process signaling inputs to generate diverse dynamic responses. The budding) Tj
+0 -12 Td (yeast general stress-responsive TF Msn2 acted as a tunable signal processor that could) Tj
+0 -12 Td (track, filter, or integrate signals in an input-dependent manner. This tunable signal) Tj
+0 -12 Td (processing appears to originate from dual regulation of both nuclear import and export by) Tj
+0 -12 Td (phosphorylation, as mutants with one form of regulation sustained only one signal-processing) Tj
+0 -12 Td (function. Versatile signal processing by Msn2 is crucial for generating distinct dynamic) Tj
+0 -12 Td (responses to different natural stresses. Our findings reveal how complex signal-processing) Tj
+0 -12 Td (functions are integrated into a single molecule and provide a guide for the design of TFs) Tj
+0 -12 Td (with "programmable" signal-processing functions.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1534
+%%EOF

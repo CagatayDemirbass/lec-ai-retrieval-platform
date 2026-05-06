@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2098 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25353658) Tj
+0 -12 Td (Title: Germinal center T follicular helper cell IL-4 production is dependent on signaling lymphocytic activation molecule receptor \(CD150\).) Tj
+0 -12 Td () Tj
+0 -12 Td (CD4 T cell help is critical for the generation and maintenance of germinal centers \(GCs\),) Tj
+0 -12 Td (and T follicular helper \(T\(FH\)\) cells are the CD4 T cell subset required for this process.) Tj
+0 -12 Td (Signaling lymphocytic activation molecule \(SLAM\)-associated protein \(SAP [SH2D1A]\)) Tj
+0 -12 Td (expression in CD4 T cells is essential for GC development. However, SAP-deficient mice have) Tj
+0 -12 Td (only a moderate defect in T\(FH\) differentiation, as defined by common T\(FH\) surface markers.) Tj
+0 -12 Td (CXCR5\(+\) T\(FH\) cells are found within the GC, as well as along the boundary regions of T/B) Tj
+0 -12 Td (cell zones. In this study, we show that GC-associated T follicular helper \(GC T\(FH\)\) cells) Tj
+0 -12 Td (can be identified by their coexpression of CXCR5 and the GL7 epitope, allowing for) Tj
+0 -12 Td (phenotypic and functional analysis of T\(FH\) and GC T\(FH\) populations. GC T\(FH\) cells are a) Tj
+0 -12 Td (functionally discrete subset of further polarized T\(FH\) cells, with enhanced B cell help) Tj
+0 -12 Td (capacity and a specialized ability to produce IL-4 in a T\(H\)2-independent manner.) Tj
+0 -12 Td (Strikingly, SAP-deficient mice have an absence of the GC T\(FH\) cell subset and SAP\(-\) T\(FH\)) Tj
+0 -12 Td (cells are defective in IL-4 and IL-21 production. We further demonstrate that SLAM \(Slamf1,) Tj
+0 -12 Td (CD150\), a surface receptor that uses SAP signaling, is specifically required for IL-4) Tj
+0 -12 Td (production by GC T\(FH\) cells. GC T\(FH\) cells require IL-4 and -21 production for optimal) Tj
+0 -12 Td (help to B cells. These data illustrate complexities of SAP-dependent SLAM family receptor) Tj
+0 -12 Td (signaling, revealing a prominent role for SLAM receptor ligation in IL-4 production by GC) Tj
+0 -12 Td (CD4 T cells but not in T\(FH\) cell and GC T\(FH\) cell differentiation.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2461
+%%EOF

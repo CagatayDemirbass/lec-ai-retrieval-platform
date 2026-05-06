@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1787 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24555417) Tj
+0 -12 Td (Title: Interplay between microtubule bundling and sorting factors ensures acentriolar spindle stability during C. elegans oocyte meiosis) Tj
+0 -12 Td () Tj
+0 -12 Td (In many species, oocyte meiosis is carried out in the absence of centrioles. As a result,) Tj
+0 -12 Td (microtubule organization, spindle assembly, and chromosome segregation proceed by unique) Tj
+0 -12 Td (mechanisms. Here, we report insights into the principles underlying this specialized form of) Tj
+0 -12 Td (cell division, through studies of C. elegans KLP-15 and KLP-16, two highly homologous) Tj
+0 -12 Td (members of the kinesin-14 family of minus-end-directed kinesins. These proteins localize to) Tj
+0 -12 Td (the acentriolar oocyte spindle and promote microtubule bundling during spindle assembly;) Tj
+0 -12 Td (following KLP-15/16 depletion, microtubule bundles form but then collapse into a) Tj
+0 -12 Td (disorganized array. Surprisingly, despite this defect we found that during anaphase,) Tj
+0 -12 Td (microtubules are able to reorganize into a bundled array that facilitates chromosome) Tj
+0 -12 Td (segregation. This phenotype therefore enabled us to identify factors promoting microtubule) Tj
+0 -12 Td (organization during anaphase, whose contributions are normally undetectable in wild-type) Tj
+0 -12 Td (worms; we found that SPD-1 \(PRC1\) bundles microtubules and KLP-18 \(kinesin-12\) likely sorts) Tj
+0 -12 Td (those bundles into a functional orientation capable of mediating chromosome segregation.) Tj
+0 -12 Td (Therefore, our studies have revealed an interplay between distinct mechanisms that together) Tj
+0 -12 Td (promote spindle formation and chromosome segregation in the absence of structural cues such) Tj
+0 -12 Td (as centrioles.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2150
+%%EOF

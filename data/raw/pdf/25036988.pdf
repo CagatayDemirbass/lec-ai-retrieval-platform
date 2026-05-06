@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1384 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25036988) Tj
+0 -12 Td (Title: Loss of lamin B1 results in prolongation of S phase and decondensation of chromosome territories.) Tj
+0 -12 Td () Tj
+0 -12 Td (Nuclear lamin B1 \(LMNB1\) constitutes one of the major structural proteins in the lamina) Tj
+0 -12 Td (mesh. We silenced the expression of LMNB1 by RNA interference in the colon cancer cell line) Tj
+0 -12 Td (DLD-1 and showed a dramatic redistribution of H3K27me3 from the periphery to a more) Tj
+0 -12 Td (homogeneous nuclear dispersion. In addition, we observed telomere attrition and an increased) Tj
+0 -12 Td (frequency of micronuclei and nuclear blebs. By 3D-FISH analyses, we demonstrated that the) Tj
+0 -12 Td (volume and surface of chromosome territories were significantly larger in LMNB1-depleted) Tj
+0 -12 Td (cells, suggesting that LMNB1 is required to maintain chromatin condensation in interphase) Tj
+0 -12 Td (nuclei. These changes led to a prolonged S phase due to activation of Chk1. Finally,) Tj
+0 -12 Td (silencing of LMNB1 resulted in extensive changes in alternative splicing of multiple genes) Tj
+0 -12 Td (and in a higher number of enlarged nuclear speckles. Taken together, our results suggest a) Tj
+0 -12 Td (mechanistic role of the nuclear lamina in the organization of chromosome territories,) Tj
+0 -12 Td (maintenance of genome integrity and proper gene splicing.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1747
+%%EOF

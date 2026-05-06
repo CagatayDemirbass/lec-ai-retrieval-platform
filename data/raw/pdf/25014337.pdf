@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1892 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25014337) Tj
+0 -12 Td (Title: The human immunodeficiency virus type 1 nonnucleoside reverse transcriptase inhibitor resistance mutation I132M confers hypersensitivity to nucleoside analogs.) Tj
+0 -12 Td () Tj
+0 -12 Td (We previously identified a rare mutation in human immunodeficiency virus type 1 \(HIV-1\)) Tj
+0 -12 Td (reverse transcriptase \(RT\), I132M, which confers high-level resistance to the nonnucleoside) Tj
+0 -12 Td (RT inhibitors \(NNRTIs\) nevirapine and delavirdine. In this study, we have further) Tj
+0 -12 Td (characterized the role of this mutation in viral replication capacity and in resistance to) Tj
+0 -12 Td (other RT inhibitors. Surprisingly, our data show that I132M confers marked) Tj
+0 -12 Td (hypersusceptibility to the nucleoside analogs lamivudine \(3TC\) and tenofovir at both the) Tj
+0 -12 Td (virus and enzyme levels. Subunit-selective mutagenesis studies revealed that the mutation in) Tj
+0 -12 Td (the p51 subunit of RT was responsible for the increased sensitivity to the drugs, and) Tj
+0 -12 Td (transient kinetic analyses showed that this hypersusceptibility was due to I132M decreasing) Tj
+0 -12 Td (the enzyme's affinity for the natural dCTP substrate but increasing its affinity for 3TC-) Tj
+0 -12 Td (triphosphate. Furthermore, the replication capacity of HIV-1 containing I132M is severely) Tj
+0 -12 Td (impaired. This decrease in viral replication capacity could be partially or completely) Tj
+0 -12 Td (compensated for by the A62V or L214I mutation, respectively. Taken together, these results) Tj
+0 -12 Td (help to explain the infrequent selection of I132M in patients for whom NNRTI regimens are) Tj
+0 -12 Td (failing and furthermore demonstrate that a single mutation outside of the polymerase active) Tj
+0 -12 Td (site and inside of the p51 subunit of RT can significantly influence nucleotide selectivity.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2255
+%%EOF

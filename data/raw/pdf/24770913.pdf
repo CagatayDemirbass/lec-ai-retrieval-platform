@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1829 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24770913) Tj
+0 -12 Td (Title: Potassium channel structure and function as reported by a single glycosylation sequon.) Tj
+0 -12 Td () Tj
+0 -12 Td (Inwardly rectifying K+ channels \(IRKs\) are highly K\(+\)-selective, integral membrane proteins) Tj
+0 -12 Td (that help maintain resting the membrane potential and cell volume. Integral membrane) Tj
+0 -12 Td (proteins as a class are frequently N-glycosylated with the attached carbohydrate being) Tj
+0 -12 Td (extracellular and perhaps modulating function. However, dynamic effects of glycosylation) Tj
+0 -12 Td (have yet to be demonstrated at the molecular level. ROMK1, a member of the IRK family is) Tj
+0 -12 Td (particularly suited to the study of glycosylation because it has a single N-glycosylation) Tj
+0 -12 Td (consensus sequence \(Ho, K., Nichols, C. G., Lederer, W. J., Lytton, J., Vassilev, P. M.,) Tj
+0 -12 Td (Kanazirska, M. V., and Herbert, S. C. \(1993\) Nature 362, 31-38\). We show that ROMK1 is) Tj
+0 -12 Td (expressed in a functional state in the plasmalemma of an insect cell line \(Spodoptera) Tj
+0 -12 Td (frugiperda, Sf9\) and has two structures, glycosylated and unglycosylated. To test) Tj
+0 -12 Td (functionality, glycosylation was abolished by an N117Q mutation or by treatment with) Tj
+0 -12 Td (tunicamycin. Whole cell currents were greatly reduced in both of the unglycosylated forms) Tj
+0 -12 Td (compared to wild-type. Single channel currents revealed a dramatic decrease in opening) Tj
+0 -12 Td (probability, po, as the causative factor. Thus we have shown biochemically that the) Tj
+0 -12 Td (N-glycosylation sequon is extracellular, a result consistent with present topological models) Tj
+0 -12 Td (of IRKs, and we conclude that sequon occupancy by carbohydrate stabilizes the open state of) Tj
+0 -12 Td (ROMK1.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2192
+%%EOF

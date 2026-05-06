@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1185 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25682129) Tj
+0 -12 Td (Title: p53 binding to nucleosomal DNA depends on the rotational positioning of DNA response element.) Tj
+0 -12 Td () Tj
+0 -12 Td (The sequence-specific binding to DNA is crucial for the p53 tumor suppressor function. To) Tj
+0 -12 Td (investigate the constraints imposed on p53-DNA recognition by nucleosomal organization, we) Tj
+0 -12 Td (studied binding of the p53 DNA binding domain \(p53DBD\) and full-length wild-type p53 protein) Tj
+0 -12 Td (to a single p53 response element \(p53RE\) placed near the nucleosomal dyad in six rotational) Tj
+0 -12 Td (settings. We demonstrate that the strongest p53 binding occurs when the p53RE in the) Tj
+0 -12 Td (nucleosome is bent in the same direction as observed for the p53-DNA complexes in solution) Tj
+0 -12 Td (and in co-crystals. The p53RE becomes inaccessible, however, if its orientation in the core) Tj
+0 -12 Td (particle is changed by approximately 180 degrees. Our observations indicate that the) Tj
+0 -12 Td (orientation of the binding sites on a nucleosome may play a significant role in the initial) Tj
+0 -12 Td (p53-DNA recognition and subsequent cofactor recruitment.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1548
+%%EOF

@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1293 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25479072) Tj
+0 -12 Td (Title: Efficient T cell activation requires an optimal dwell-time of interaction between the TCR and the pMHC complex) Tj
+0 -12 Td () Tj
+0 -12 Td (Cytotoxic T cell \(CTL\) activation by antigen requires the specific detection of) Tj
+0 -12 Td (peptide?major histo-compatibility class I \(pMHC\) molecules on the target-cell surface by the) Tj
+0 -12 Td (T cell receptor \(TCR\). We examined the effect of mutations in the antigen-binding site of a) Tj
+0 -12 Td (Kb-restricted TCR on T cell activation, antigen binding and dissociation from antigen. These) Tj
+0 -12 Td (parameters were also examined for variants derived from a Kd-restricted peptide that was) Tj
+0 -12 Td (recognized by a CTL clone. Using these two independent systems, we show that T cell) Tj
+0 -12 Td (activation can be impaired by mutations that either decrease or increase the binding half-) Tj
+0 -12 Td (life of the TCR-pMHC interaction. Our data indicate that efficient T cell activation occurs) Tj
+0 -12 Td (within an optimal dwell-time range of TCR-pMHC interaction. This restricted dwell-time range) Tj
+0 -12 Td (is consistent with the exclusion of either extremely low or high affinity T cells from the) Tj
+0 -12 Td (expanded population during immune responses.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1656
+%%EOF

@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2003 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24922825) Tj
+0 -12 Td (Title: A chikungunya fever vaccine utilizing an insect-specific virus platform) Tj
+0 -12 Td () Tj
+0 -12 Td (Traditionally, vaccine development involves tradeoffs between immunogenicity and safety.) Tj
+0 -12 Td (Live-attenuated vaccines typically offer rapid and durable immunity but have reduced safety) Tj
+0 -12 Td (when compared to inactivated vaccines. In contrast, the inability of inactivated vaccines to) Tj
+0 -12 Td (replicate enhances safety at the expense of immunogenicity, often necessitating multiple) Tj
+0 -12 Td (doses and boosters. To overcome these tradeoffs, we developed the insect-specific) Tj
+0 -12 Td (alphavirus, Eilat virus \(EILV\), as a vaccine platform. To address the chikungunya fever) Tj
+0 -12 Td (\(CHIKF\) pandemic, we used an EILV cDNA clone to design a chimeric virus containing the) Tj
+0 -12 Td (chikungunya virus \(CHIKV\) structural proteins. The recombinant EILV/CHIKV was structurally) Tj
+0 -12 Td (identical at 10 Å to wild-type CHIKV, as determined by single-particle cryo-electron) Tj
+0 -12 Td (microscopy, and it mimicked the early stages of CHIKV replication in vertebrate cells from) Tj
+0 -12 Td (attachment and entry to viral RNA delivery. Yet the recombinant virus remained completely) Tj
+0 -12 Td (defective for productive replication, providing a high degree of safety. A single dose of) Tj
+0 -12 Td (EILV/CHIKV produced in mosquito cells elicited rapid \(within 4 d\) and long-lasting \(>290 d\)) Tj
+0 -12 Td (neutralizing antibodies that provided complete protection in two different mouse models. In) Tj
+0 -12 Td (nonhuman primates, EILV/CHIKV elicited rapid and robust immunity that protected against) Tj
+0 -12 Td (viremia and telemetrically monitored fever. Our EILV platform represents the first) Tj
+0 -12 Td (structurally native application of an insect-specific virus in preclinical vaccine) Tj
+0 -12 Td (development and highlights the potential application of such viruses in vaccinology.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2366
+%%EOF

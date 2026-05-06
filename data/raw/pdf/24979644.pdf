@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2047 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24979644) Tj
+0 -12 Td (Title: Frozen robust multiarray analysis \(fRMA\).) Tj
+0 -12 Td () Tj
+0 -12 Td (Robust multiarray analysis \(RMA\) is the most widely used preprocessing algorithm for) Tj
+0 -12 Td (Affymetrix and Nimblegen gene expression microarrays. RMA performs background correction,) Tj
+0 -12 Td (normalization, and summarization in a modular way. The last 2 steps require multiple arrays) Tj
+0 -12 Td (to be analyzed simultaneously. The ability to borrow information across samples provides RMA) Tj
+0 -12 Td (various advantages. For example, the summarization step fits a parametric model that) Tj
+0 -12 Td (accounts for probe effects, assumed to be fixed across arrays, and improves outlier) Tj
+0 -12 Td (detection. Residuals, obtained from the fitted model, permit the creation of useful quality) Tj
+0 -12 Td (metrics. However, the dependence on multiple arrays has 2 drawbacks: \(1\) RMA cannot be used) Tj
+0 -12 Td (in clinical settings where samples must be processed individually or in small batches and) Tj
+0 -12 Td (\(2\) data sets preprocessed separately are not comparable. We propose a preprocessing) Tj
+0 -12 Td (algorithm, frozen RMA \(fRMA\), which allows one to analyze microarrays individually or in) Tj
+0 -12 Td (small batches and then combine the data for analysis. This is accomplished by utilizing) Tj
+0 -12 Td (information from the large publicly available microarray databases. In particular, estimates) Tj
+0 -12 Td (of probe-specific effects and variances are precomputed and frozen. Then, with new data) Tj
+0 -12 Td (sets, these are used in concert with information from the new arrays to normalize and) Tj
+0 -12 Td (summarize the data. We find that fRMA is comparable to RMA when the data are analyzed as a) Tj
+0 -12 Td (single batch and outperforms RMA when analyzing multiple batches. The methods described here) Tj
+0 -12 Td (are implemented in the R package fRMA and are currently available for download from the) Tj
+0 -12 Td (software section of http://rafalab.jhsph.edu.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2410
+%%EOF

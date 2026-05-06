@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2212 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24896957) Tj
+0 -12 Td (Title: Rate and molecular spectrum of spontaneous mutations in the bacterium Escherichia coli as determined by whole-genome sequencing.) Tj
+0 -12 Td () Tj
+0 -12 Td (Knowledge of the rate and nature of spontaneous mutation is fundamental to understanding) Tj
+0 -12 Td (evolutionary and molecular processes. In this report, we analyze spontaneous mutations) Tj
+0 -12 Td (accumulated over thousands of generations by wild-type Escherichia coli and a derivative) Tj
+0 -12 Td (defective in mismatch repair \(MMR\), the primary pathway for correcting replication errors.) Tj
+0 -12 Td (The major conclusions are \(i\) the mutation rate of a wild-type E. coli strain is ~1 × 10\(-3\)) Tj
+0 -12 Td (per genome per generation; \(ii\) mutations in the wild-type strain have the expected) Tj
+0 -12 Td (mutational bias for G:C > A:T mutations, but the bias changes to A:T > G:C mutations in the) Tj
+0 -12 Td (absence of MMR; \(iii\) during replication, A:T > G:C transitions preferentially occur with A) Tj
+0 -12 Td (templating the lagging strand and T templating the leading strand, whereas G:C > A:T) Tj
+0 -12 Td (transitions preferentially occur with C templating the lagging strand and G templating the) Tj
+0 -12 Td (leading strand; \(iv\) there is a strong bias for transition mutations to occur at) Tj
+0 -12 Td (5'ApC3'/3'TpG5' sites \(where bases 5'A and 3'T are mutated\) and, to a lesser extent, at) Tj
+0 -12 Td (5'GpC3'/3'CpG5' sites \(where bases 5'G and 3'C are mutated\); \(v\) although the rate of small) Tj
+0 -12 Td (\(?4 nt\) insertions and deletions is high at repeat sequences, these events occur at only) Tj
+0 -12 Td (1/10th the genomic rate of base-pair substitutions. MMR activity is genetically regulated,) Tj
+0 -12 Td (and bacteria isolated from nature often lack MMR capacity, suggesting that modulation of MMR) Tj
+0 -12 Td (can be adaptive. Thus, comparing results from the wild-type and MMR-defective strains may) Tj
+0 -12 Td (lead to a deeper understanding of factors that determine mutation rates and spectra, how) Tj
+0 -12 Td (these factors may differ among organisms, and how they may be shaped by environmental) Tj
+0 -12 Td (conditions.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2575
+%%EOF

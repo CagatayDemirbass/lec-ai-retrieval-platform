@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1714 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25519138) Tj
+0 -12 Td (Title: Regulation of arabinose and xylose metabolism in Escherichia coli.) Tj
+0 -12 Td () Tj
+0 -12 Td (Bacteria such as Escherichia coli will often consume one sugar at a time when fed multiple) Tj
+0 -12 Td (sugars, in a process known as carbon catabolite repression. The classic example involves) Tj
+0 -12 Td (glucose and lactose, where E. coli will first consume glucose, and only when it has consumed) Tj
+0 -12 Td (all of the glucose will it begin to consume lactose. In addition to that of lactose, glucose) Tj
+0 -12 Td (also represses the consumption of many other sugars, including arabinose and xylose. In this) Tj
+0 -12 Td (work, we characterized a second hierarchy in E. coli, that between arabinose and xylose. We) Tj
+0 -12 Td (show that, when grown in a mixture of the two pentoses, E. coli will consume arabinose) Tj
+0 -12 Td (before it consumes xylose. Consistent with a mechanism involving catabolite repression, the) Tj
+0 -12 Td (expression of the xylose metabolic genes is repressed in the presence of arabinose. We found) Tj
+0 -12 Td (that this repression is AraC dependent and involves a mechanism where arabinose-bound AraC) Tj
+0 -12 Td (binds to the xylose promoters and represses gene expression. Collectively, these results) Tj
+0 -12 Td (demonstrate that sugar utilization in E. coli involves multiple layers of regulation, where) Tj
+0 -12 Td (cells will consume first glucose, then arabinose, and finally xylose. These results may be) Tj
+0 -12 Td (pertinent in the metabolic engineering of E. coli strains capable of producing chemical and) Tj
+0 -12 Td (biofuels from mixtures of hexose and pentose sugars derived from plant biomass.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2077
+%%EOF

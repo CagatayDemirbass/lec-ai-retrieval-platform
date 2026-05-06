@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1883 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24335068) Tj
+0 -12 Td (Title: Divalent cations differentially regulate integrin alphaIIb cytoplasmic tail binding to beta3 and to calcium- and integrin-binding protein.) Tj
+0 -12 Td () Tj
+0 -12 Td (We have used recombinant or synthetic alphaIIb and beta3 integrin cytoplasmic peptides to) Tj
+0 -12 Td (study their in vitro complexation and ligand binding capacity by surface plasmon resonance.) Tj
+0 -12 Td (alpha.beta heterodimerization occurred in a 1:1 stoichiometry with a weak KD in the) Tj
+0 -12 Td (micromolar range. Divalent cations were not required for this association but stabilized the) Tj
+0 -12 Td (alpha.beta complex by decreasing the dissociation rate. alpha.beta complexation was impaired) Tj
+0 -12 Td (by the R995A substitution or the KVGFFKR deletion in alphaIIb but not by the beta3 S752P) Tj
+0 -12 Td (mutation. Recombinant calcium- and integrin-binding protein \(CIB\), an alphaIIb-specific) Tj
+0 -12 Td (ligand, bound to the alphaIIb cytoplasmic peptide in a Ca2+- or Mn2+-independent, one-to-one) Tj
+0 -12 Td (reaction with a KD value of 12 microM. In contrast, in vitro liquid phase binding of CIB to) Tj
+0 -12 Td (intact alphaIIbbeta3 occurred preferentially with Mn2+-activated alphaIIbbeta3 conformers,) Tj
+0 -12 Td (as demonstrated by enhanced coimmunoprecipitation of CIB with PAC-1-captured Mn2+-activated) Tj
+0 -12 Td (alphaIIbbeta3, suggesting that Mn2+ activation of intact alphaIIbbeta3 induces the exposure) Tj
+0 -12 Td (of a CIB-binding site, spontaneously exposed by the free alphaIIb peptide. Since CIB did not) Tj
+0 -12 Td (stimulate PAC-1 binding to inactive alphaIIbbeta3 nor prevented activated alphaIIbbeta3) Tj
+0 -12 Td (occupancy by PAC-1, we conclude that CIB does not regulate alphaIIbbeta3 inside-out) Tj
+0 -12 Td (signaling, but rather is involved in an alphaIIbbeta3 post-receptor occupancy event.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2246
+%%EOF

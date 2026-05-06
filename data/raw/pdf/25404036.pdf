@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1992 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25404036) Tj
+0 -12 Td (Title: Three-Dimensional Modeling and Quantitative Analysis of Gap Junction Distributions in Cardiac Tissue) Tj
+0 -12 Td () Tj
+0 -12 Td (Gap junctions play a fundamental role in intercellular communication in cardiac tissue.) Tj
+0 -12 Td (Various types of heart disease including hypertrophy and ischemia are associated with) Tj
+0 -12 Td (alterations of the spatial arrangement of gap junctions. Previous studies applied two-) Tj
+0 -12 Td (dimensional optical and electron-microscopy to visualize gap junction arrangements. In) Tj
+0 -12 Td (normal cardiomyocytes, gap junctions were primarily found at cell ends, but can be found) Tj
+0 -12 Td (also in more central regions. In this study, we extended these approaches toward three-) Tj
+0 -12 Td (dimensional reconstruction of gap junction distributions based on high-resolution scanning) Tj
+0 -12 Td (confocal microscopy and image processing. We developed methods for quantitative) Tj
+0 -12 Td (characterization of gap junction distributions based on analysis of intensity profiles along) Tj
+0 -12 Td (the principal axes of myocytes. The analyses characterized gap junction polarization at cell) Tj
+0 -12 Td (ends and higher-order statistical image moments of intensity profiles. The methodology was) Tj
+0 -12 Td (tested in rat ventricular myocardium. Our analysis yielded novel quantitative data on gap) Tj
+0 -12 Td (junction distributions. In particular, the analysis demonstrated that the distributions) Tj
+0 -12 Td (exhibit significant variability with respect to polarization, skewness, and kurtosis. We) Tj
+0 -12 Td (suggest that this methodology provides a quantitative alternative to current approaches) Tj
+0 -12 Td (based on visual inspection, with applications in particular in characterization of) Tj
+0 -12 Td (engineered and diseased myocardium. Furthermore, we propose that these data provide improved) Tj
+0 -12 Td (input for computational modeling of cardiac conduction.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2355
+%%EOF

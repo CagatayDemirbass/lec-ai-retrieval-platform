@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2188 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24042363) Tj
+0 -12 Td (Title: Targeting TLR4 signaling by TLR4 Toll/IL-1 receptor domain-derived decoy peptides: identification of the TLR4 Toll/IL-1 receptor domain dimerization interface.) Tj
+0 -12 Td () Tj
+0 -12 Td (Agonist-induced dimerization of TLR4 Toll/IL-1R \(TIR\) domains initiates intracellular) Tj
+0 -12 Td (signaling. Therefore, identification of the TLR4-TIR dimerization interface is one key to) Tj
+0 -12 Td (the rational design of therapeutics that block TLR4 signaling. A library of cell-permeating) Tj
+0 -12 Td (decoy peptides, each of which represents a nonfragmented patch of the TLR4 TIR surface, was) Tj
+0 -12 Td (designed such that the peptides entirely encompass the TLR4 TIR surface. Each peptide was) Tj
+0 -12 Td (synthesized in tandem with a cell-permeating Antennapedia homeodomain sequence and tested) Tj
+0 -12 Td (for the ability to inhibit early cytokine mRNA expression and MAPK activation in LPS-) Tj
+0 -12 Td (stimulated primary murine macrophages. Five peptides--4R1, 4R3, 4BB, 4R9, and 4?E--potently) Tj
+0 -12 Td (inhibited all manifestations of TLR4, but not TLR2 signaling. When tested for their ability) Tj
+0 -12 Td (to bind directly to TLR4 TIR by Förster resonance energy transfer using time-resolved) Tj
+0 -12 Td (fluorescence spectroscopy, Bodipy-TMR-X-labeled 4R1, 4BB, and 4?E quenched fluorescence of) Tj
+0 -12 Td (TLR4-Cerulean expressed in HeLa or HEK293T cells, whereas 4R3 was partially active, and 4R9) Tj
+0 -12 Td (was least active. These findings suggest that the area between the BB loop of TLR4 and its) Tj
+0 -12 Td (fifth helical region mediates TLR4 TIR dimerization. Moreover, our data provide direct) Tj
+0 -12 Td (evidence for the utility of the decoy peptide approach, in which peptides representing) Tj
+0 -12 Td (various surface-exposed segments of a protein are initially probed for the ability to) Tj
+0 -12 Td (inhibit protein function, and then their specific targets are identified by Förster) Tj
+0 -12 Td (resonance energy transfer to define recognition sites in signaling proteins that may be) Tj
+0 -12 Td (targeted therapeutically to disrupt functional transient protein interactions.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2551
+%%EOF

@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1277 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23897346) Tj
+0 -12 Td (Title: Bayesian models leveraging bioactivity and cytotoxicity information for drug discovery.) Tj
+0 -12 Td () Tj
+0 -12 Td (Identification of unique leads represents a significant challenge in drug discovery. This) Tj
+0 -12 Td (hurdle is magnified in neglected diseases such as tuberculosis. We have leveraged public) Tj
+0 -12 Td (high-throughput screening \(HTS\) data to experimentally validate a virtual screening approach) Tj
+0 -12 Td (employing Bayesian models built with bioactivity information \(single-event model\) as well as) Tj
+0 -12 Td (bioactivity and cytotoxicity information \(dual-event model\). We virtually screened a) Tj
+0 -12 Td (commercial library and experimentally confirmed actives with hit rates exceeding typical HTS) Tj
+0 -12 Td (results by one to two orders of magnitude. This initial dual-event Bayesian model identified) Tj
+0 -12 Td (compounds with antitubercular whole-cell activity and low mammalian cell cytotoxicity from a) Tj
+0 -12 Td (published set of antimalarials. The most potent hit exhibits the in vitro activity and in) Tj
+0 -12 Td (vitro/in vivo safety profile of a drug lead. These Bayesian models offer significant) Tj
+0 -12 Td (economies in time and cost to drug discovery.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1640
+%%EOF

@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1591 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23804187) Tj
+0 -12 Td (Title: Wnt/?-catenin signaling defines organizing centers that orchestrate growth and differentiation of the regenerating zebrafish caudal fin.) Tj
+0 -12 Td () Tj
+0 -12 Td (Zebrafish regenerate their fins via the formation of a population of progenitor cells, the) Tj
+0 -12 Td (blastema. Wnt/?-catenin signaling is essential for blastemal cell proliferation and) Tj
+0 -12 Td (patterning of the overlying epidermis. Yet, we find that ?-catenin signaling is neither) Tj
+0 -12 Td (active in the epidermis nor the majority of the proliferative blastemal cells. Rather,) Tj
+0 -12 Td (tissue-specific pathway interference indicates that Wnt signaling in the nonproliferative) Tj
+0 -12 Td (distal blastema is required for cell proliferation in the proximal blastema, and signaling) Tj
+0 -12 Td (in cells lining the osteoblasts directs osteoblast differentiation. Thus, Wnt signaling) Tj
+0 -12 Td (regulates epidermal patterning, blastemal cell proliferation, and osteoblast maturation) Tj
+0 -12 Td (indirectly via secondary signals. Gene expression profiling, chromatin immunoprecipitation,) Tj
+0 -12 Td (and functional rescue experiments suggest that Wnt/?-catenin signaling acts through Fgf and) Tj
+0 -12 Td (Bmp signaling to control epidermal patterning, whereas retinoic acid and Hedgehog signals) Tj
+0 -12 Td (mediate its effects on blastemal cell proliferation. We propose that Wnt signaling) Tj
+0 -12 Td (orchestrates fin regeneration by defining organizing centers that instruct cellular) Tj
+0 -12 Td (behaviors of adjacent tissues.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1954
+%%EOF

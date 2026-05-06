@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2168 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 23983289) Tj
+0 -12 Td (Title: Accuracy of ICD-9-CM codes for identifying cardiovascular and stroke risk factors.) Tj
+0 -12 Td () Tj
+0 -12 Td (OBJECTIVES We sought to determine which ICD-9-CM codes in Medicare Part A data identify) Tj
+0 -12 Td (cardiovascular and stroke risk factors. DESIGN AND PARTICIPANTS This was a cross-sectional) Tj
+0 -12 Td (study comparing ICD-9-CM data to structured medical record review from 23,657 Medicare) Tj
+0 -12 Td (beneficiaries aged 20 to 105 years who had atrial fibrillation. MEASUREMENTS Quality) Tj
+0 -12 Td (improvement organizations used standardized abstraction instruments to determine the) Tj
+0 -12 Td (presence of 9 cardiovascular and stroke risk factors. Using the chart abstractions as the) Tj
+0 -12 Td (gold standard, we assessed the accuracy of ICD-9-CM codes to identify these risk factors.) Tj
+0 -12 Td (MAIN RESULTS ICD-9-CM codes for all risk factors had high specificity \(>0.95\) and low) Tj
+0 -12 Td (sensitivity \(< or =0.76\). The positive predictive values were greater than 0.95 for 5) Tj
+0 -12 Td (common, chronic risk factors-coronary artery disease, stroke/transient ischemic attack,) Tj
+0 -12 Td (heart failure, diabetes, and hypertension. The sixth common risk factor, valvular heart) Tj
+0 -12 Td (disease, had a positive predictive value of 0.93. For all 6 common risk factors, negative) Tj
+0 -12 Td (predictive values ranged from 0.52 to 0.91. The rare risk factors-arterial peripheral) Tj
+0 -12 Td (embolus, intracranial hemorrhage, and deep venous thrombosis-had high negative predictive) Tj
+0 -12 Td (value \(> or =0.98\) but moderate positive predictive values \(range, 0.54-0.77\) in this) Tj
+0 -12 Td (population. CONCLUSIONS Using ICD-9-CM codes alone, heart failure, coronary artery disease,) Tj
+0 -12 Td (diabetes, hypertension, and stroke can be ruled in but not necessarily ruled out. Where) Tj
+0 -12 Td (feasible, review of additional data \(eg, physician notes or imaging studies\) should be used) Tj
+0 -12 Td (to confirm the diagnosis of valvular disease, arterial peripheral embolus, intracranial) Tj
+0 -12 Td (hemorrhage, and deep venous thrombosis.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2531
+%%EOF

@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1708 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25629722) Tj
+0 -12 Td (Title: Eset partners with Oct4 to restrict extraembryonic trophoblast lineage potential in embryonic stem cells.) Tj
+0 -12 Td () Tj
+0 -12 Td (The histone H3 Lys 9 \(H3K9\) methyltransferase Eset is an epigenetic regulator critical for) Tj
+0 -12 Td (the development of the inner cell mass \(ICM\). Although ICM-derived embryonic stem \(ES\) cells) Tj
+0 -12 Td (are normally unable to contribute to the trophectoderm \(TE\) in blastocysts, we find that) Tj
+0 -12 Td (depletion of Eset by shRNAs leads to differentiation with the formation of trophoblast-like) Tj
+0 -12 Td (cells and induction of trophoblast-associated gene expression. Using chromatin) Tj
+0 -12 Td (immmunoprecipitation \(ChIP\) and sequencing \(ChIP-seq\) analyses, we identified Eset target) Tj
+0 -12 Td (genes with Eset-dependent H3K9 trimethylation. We confirmed that genes that are) Tj
+0 -12 Td (preferentially expressed in the TE \(Tcfap2a and Cdx2\) are bound and repressed by Eset.) Tj
+0 -12 Td (Single-cell PCR analysis shows that the expression of Cdx2 and Tcfap2a is also induced in) Tj
+0 -12 Td (Eset-depleted morula cells. Importantly, Eset-depleted cells can incorporate into the TE of) Tj
+0 -12 Td (a blastocyst and, subsequently, placental tissues. Coimmunoprecipitation and ChIP assays) Tj
+0 -12 Td (further demonstrate that Eset interacts with Oct4, which in turn recruits Eset to silence) Tj
+0 -12 Td (these trophoblast-associated genes. Our results suggest that Eset restricts the) Tj
+0 -12 Td (extraembryonic trophoblast lineage potential of pluripotent cells and links an epigenetic) Tj
+0 -12 Td (regulator to key cell fate decision through a pluripotency factor.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2071
+%%EOF

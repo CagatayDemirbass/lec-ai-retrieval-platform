@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1839 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 25186412) Tj
+0 -12 Td (Title: Large-scale gene function analysis with the PANTHER classification system) Tj
+0 -12 Td () Tj
+0 -12 Td (The PANTHER \(protein annotation through evolutionary relationship\) classification system) Tj
+0 -12 Td (\(http://www.pantherdb.org/\) is a comprehensive system that combines gene function, ontology,) Tj
+0 -12 Td (pathways and statistical analysis tools that enable biologists to analyze large-scale,) Tj
+0 -12 Td (genome-wide data from sequencing, proteomics or gene expression experiments. The system is) Tj
+0 -12 Td (built with 82 complete genomes organized into gene families and subfamilies, and their) Tj
+0 -12 Td (evolutionary relationships are captured in phylogenetic trees, multiple sequence alignments) Tj
+0 -12 Td (and statistical models \(hidden Markov models or HMMs\). Genes are classified according to) Tj
+0 -12 Td (their function in several different ways: families and subfamilies are annotated with) Tj
+0 -12 Td (ontology terms \(Gene Ontology \(GO\) and PANTHER protein class\), and sequences are assigned to) Tj
+0 -12 Td (PANTHER pathways. The PANTHER website includes a suite of tools that enable users to browse) Tj
+0 -12 Td (and query gene functions, and to analyze large-scale experimental data with a number of) Tj
+0 -12 Td (statistical tests. It is widely used by bench scientists, bioinformaticians, computer) Tj
+0 -12 Td (scientists and systems biologists. In the 2013 release of PANTHER \(v.8.0\), in addition to an) Tj
+0 -12 Td (update of the data content, we redesigned the website interface to improve both user) Tj
+0 -12 Td (experience and the system's analytical capability. This protocol provides a detailed) Tj
+0 -12 Td (description of how to analyze genome-wide experimental data with the PANTHER classification) Tj
+0 -12 Td (system.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2202
+%%EOF

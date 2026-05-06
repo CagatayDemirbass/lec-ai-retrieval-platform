@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1863 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24512417) Tj
+0 -12 Td (Title: Lentiviral vector design and imaging approaches to visualize the early stages of cellular reprogramming.) Tj
+0 -12 Td () Tj
+0 -12 Td (Induced pluripotent stem cells \(iPSCs\) can be derived from somatic cells by gene transfer of) Tj
+0 -12 Td (reprogramming transcription factors. Expression levels of these factors strongly influence) Tj
+0 -12 Td (the overall efficacy to form iPSC colonies, but additional contribution of stochastic cell-) Tj
+0 -12 Td (intrinsic factors has been proposed. Here, we present engineered color-coded lentiviral) Tj
+0 -12 Td (vectors in which codon-optimized reprogramming factors are co-expressed by a strong) Tj
+0 -12 Td (retroviral promoter that is rapidly silenced in iPSC, and imaged the conversion of) Tj
+0 -12 Td (fibroblasts to iPSC. We combined fluorescence microscopy with long-term single cell) Tj
+0 -12 Td (tracking, and used live-cell imaging to analyze the emergence and composition of early iPSC) Tj
+0 -12 Td (clusters. Applying our engineered lentiviral vectors, we demonstrate that vector silencing) Tj
+0 -12 Td (typically occurs prior to or simultaneously with the induction of an Oct4-EGFP pluripotency) Tj
+0 -12 Td (marker. Around 7 days post-transduction \(pt\), a subfraction of cells in clonal colonies) Tj
+0 -12 Td (expressed Oct4-EGFP and rapidly expanded. Cell tracking of single cell-derived iPSC colonies) Tj
+0 -12 Td (supported the concept that stochastic epigenetic changes are necessary for reprogramming. We) Tj
+0 -12 Td (also found that iPSC colonies may emerge as a genetic mosaic originating from different) Tj
+0 -12 Td (clusters. Improved vector design with continuous cell tracking thus creates a powerful) Tj
+0 -12 Td (system to explore the subtle dynamics of biological processes such as early reprogramming) Tj
+0 -12 Td (events.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2226
+%%EOF

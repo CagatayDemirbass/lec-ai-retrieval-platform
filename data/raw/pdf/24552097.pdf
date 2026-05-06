@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2567 >>
+stream
+BT
+/F1 10 Tf
+40 750 Td
+(ID: 24552097) Tj
+0 -12 Td (Title: Cytochemistry and C-values: the less-well-known world of nuclear DNA amounts.) Tj
+0 -12 Td () Tj
+0 -12 Td (BACKGROUND In the plant sciences there are two widely applied technologies for measuring) Tj
+0 -12 Td (nuclear DNA content: Feulgen absorbance cytophotometry and flow cytometry \(FCM\). While FCM) Tj
+0 -12 Td (is, with good reasons, increasingly popular among plant scientists, absorbance-) Tj
+0 -12 Td (cytophotometric techniques lose ground. This results in a narrowing of the methodological) Tj
+0 -12 Td (repertoire, which is neither desirable nor beneficial. Both approaches have their) Tj
+0 -12 Td (advantages, but static cytophotometry seems to pose more instrumental difficulties and) Tj
+0 -12 Td (material-based problems than FCM, so that Feulgen-based data in the literature are often) Tj
+0 -12 Td (less reliable than one would expect. SCOPE The purpose of this article is to present a) Tj
+0 -12 Td (selective overview of the field of nuclear DNA content measurement, and C-values in) Tj
+0 -12 Td (particular, with a focus on the technical difficulties imposed by the characteristics of the) Tj
+0 -12 Td (biological material and with some comments on the photometrical aspects of the work. For) Tj
+0 -12 Td (over 20 years it has been known that plant polyphenols cause problems in Feulgen DNA) Tj
+0 -12 Td (cytophotometry, since they act as major staining inhibitors leading to unreliable results.) Tj
+0 -12 Td (However, little information is available about the chemical classes of plant metabolites) Tj
+0 -12 Td (capable of DNA staining interference and the mechanisms of their inhibition. Plant slimes) Tj
+0 -12 Td (are another source of concern. CONCLUSIONS In FCM research to uncover the effects of) Tj
+0 -12 Td (secondary metabolites on measurement results has begun only recently. In particular, the) Tj
+0 -12 Td (analysis of intraspecific genome size variation demands a stringent methodology which) Tj
+0 -12 Td (accounts for inhibitors. FCM tests for inhibitory effects of endogenous metabolites should) Tj
+0 -12 Td (become obligatory. The use of dry seeds for harvesting embryo and endosperm nuclei for FCM) Tj
+0 -12 Td (and Feulgen densitometry may often provide a means of circumventing staining inhibitors. The) Tj
+0 -12 Td (importance of internal standardization is highlighted. Our goal is a better understanding of) Tj
+0 -12 Td (phytochemical/cytochemical interactions in plant DNA photometry for the benefit of an ever-) Tj
+0 -12 Td (growing list of plant genome sizes.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2930
+%%EOF
