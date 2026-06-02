@@ -1,7 +1,6 @@
-# Assignment 1: Production-Grade Retrieval Platform
+# Retrieval Platform
 
-This folder contains Assignment 1: a production-grade retrieval platform over
-BEIR SciFact. It includes downloaded benchmark data, mixed-format raw ingestion
+Retrieval platform over BEIR SciFact. It includes downloaded benchmark data, mixed-format raw ingestion
 files, incremental indexing, hybrid search, reranking, and qrels-based eval.
 
 ## Downloaded Data
